@@ -1,0 +1,251 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "inputIndex": {
+        "type": "integer",
+        "description": "Position of the lookup in the request.",
+        "example": 0,
+        "nullable": true
+      },
+      "query": {
+        "type": "string",
+        "description": "Player name as submitted.",
+        "example": "Example Player",
+        "nullable": true
+      },
+      "playerName": {
+        "type": "string",
+        "description": "Resolved player name.",
+        "example": "Example Player",
+        "nullable": true
+      },
+      "playerId": {
+        "type": "string",
+        "description": "ESPN athlete ID.",
+        "example": "1234567",
+        "nullable": true
+      },
+      "league": {
+        "type": "string",
+        "description": "Resolved league.",
+        "enum": [
+          "nfl",
+          "nba",
+          "nhl",
+          "mlb",
+          null
+        ],
+        "example": "nfl",
+        "nullable": true
+      },
+      "team": {
+        "type": "string",
+        "description": "Current team.",
+        "example": "Example City Examples",
+        "nullable": true
+      },
+      "position": {
+        "type": "string",
+        "description": "Position abbreviation.",
+        "example": "QB",
+        "nullable": true
+      },
+      "status": {
+        "type": "string",
+        "description": "Normalized availability status.",
+        "enum": [
+          "ACTIVE",
+          "QUESTIONABLE",
+          "DOUBTFUL",
+          "OUT",
+          "IR",
+          "PUP",
+          "SUSPENDED",
+          "DAY_TO_DAY",
+          "UNKNOWN",
+          null
+        ],
+        "example": "QUESTIONABLE",
+        "nullable": true
+      },
+      "injuryNote": {
+        "type": "string",
+        "description": "Injury type and latest report note.",
+        "example": "Hamstring (Leg) - Example note.",
+        "nullable": true
+      },
+      "expectedReturn": {
+        "type": "string",
+        "description": "Expected return date (YYYY-MM-DD) when reported.",
+        "example": "2027-01-03",
+        "nullable": true
+      },
+      "nextGame": {
+        "type": "object",
+        "description": "Next scheduled or in-progress game within 8 days.",
+        "properties": {
+          "opponent": {
+            "type": "string",
+            "nullable": true
+          },
+          "opponentAbbr": {
+            "type": "string",
+            "nullable": true
+          },
+          "homeAway": {
+            "type": "string",
+            "nullable": true
+          },
+          "startTime": {
+            "type": "string",
+            "nullable": true
+          },
+          "gameStatus": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "required": [],
+        "additionalProperties": true,
+        "nullable": true,
+        "example": {
+          "opponent": "Example City Samples",
+          "opponentAbbr": "EXS",
+          "homeAway": "home",
+          "startTime": "2027-01-03T18:00Z",
+          "gameStatus": "scheduled"
+        }
+      },
+      "recommendation": {
+        "type": "string",
+        "description": "Start/sit call.",
+        "enum": [
+          "START",
+          "MONITOR",
+          "PIVOT",
+          "SIT",
+          "UNKNOWN",
+          null
+        ],
+        "example": "MONITOR",
+        "nullable": true
+      },
+      "reason": {
+        "type": "string",
+        "description": "Why this recommendation.",
+        "example": "Questionable. Check pre-game actives before lock.",
+        "nullable": true
+      },
+      "confidence": {
+        "type": "string",
+        "description": "Match and data confidence.",
+        "enum": [
+          "high",
+          "medium",
+          "low",
+          null
+        ],
+        "example": "high",
+        "nullable": true
+      },
+      "checkedAt": {
+        "type": "string",
+        "description": "When the lookup ran (ISO 8601).",
+        "example": "2027-01-03T12:00:00.000Z",
+        "nullable": true
+      },
+      "sourceUrl": {
+        "type": "string",
+        "description": "Upstream ESPN endpoint used.",
+        "example": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
+        "nullable": true
+      },
+      "error": {
+        "type": "string",
+        "description": "Error message when the lookup failed or the player was not found.",
+        "example": null,
+        "nullable": true
+      }
+    },
+    "required": [],
+    "additionalProperties": true
+  },
+  "views": {
+    "overview": {
+      "title": "Availability",
+      "description": "Start/sit calls",
+      "transformation": {
+        "fields": [
+          "playerName",
+          "league",
+          "team",
+          "position",
+          "status",
+          "recommendation",
+          "reason",
+          "injuryNote",
+          "expectedReturn",
+          "nextGame",
+          "confidence",
+          "checkedAt"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "playerName": {
+            "label": "Player Name",
+            "format": "text"
+          },
+          "league": {
+            "label": "League",
+            "format": "text"
+          },
+          "team": {
+            "label": "Team",
+            "format": "text"
+          },
+          "position": {
+            "label": "Position",
+            "format": "text"
+          },
+          "status": {
+            "label": "Status",
+            "format": "text"
+          },
+          "recommendation": {
+            "label": "Recommendation",
+            "format": "text"
+          },
+          "reason": {
+            "label": "Reason",
+            "format": "text"
+          },
+          "injuryNote": {
+            "label": "Injury Note",
+            "format": "text"
+          },
+          "expectedReturn": {
+            "label": "Expected Return",
+            "format": "text"
+          },
+          "nextGame": {
+            "label": "Next Game",
+            "format": "object"
+          },
+          "confidence": {
+            "label": "Confidence",
+            "format": "text"
+          },
+          "checkedAt": {
+            "label": "Checked At",
+            "format": "date"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "actorSpecification": 1,
+  "name": "fantasy-availability-mcp",
+  "title": "Fantasy Football MCP: NFL, NBA, NHL & MLB Injury Report & Start/Sit API",
+  "description": "Single-tenant Standby HTTP + MCP server for AI agents: live player injury status, next game and START / MONITOR / PIVOT / SIT calls for NFL, NBA, NHL and MLB. $0.001 per player.",
+  "version": "1.0",
+  "meta": {
+    "generatedBy": "Cursor"
+  },
+  "usesStandbyMode": true,
+  "minMemoryMbytes": 512,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "title": "Fantasy Availability input",
+  "description": "Look up one player or a batch. In Standby mode use the HTTP or MCP endpoints instead; this input is for normal runs.",
+  "type": "object",
+  "schemaVersion": 1,
+  "additionalProperties": false,
+  "properties": {
+    "player": {
+      "title": "Player",
+      "type": "string",
+      "description": "Single player name, e.g. Patrick Mahomes. Partial and accent-insensitive.",
+      "editor": "textfield"
+    },
+    "league": {
+      "title": "League",
+      "type": "string",
+      "description": "League to search. auto searches NFL, NBA, NHL and MLB.",
+      "default": "auto",
+      "enum": [
+        "auto",
+        "nfl",
+        "nba",
+        "nhl",
+        "mlb"
+      ],
+      "enumTitles": [
+        "Auto (all four)",
+        "NFL",
+        "NBA",
+        "NHL",
+        "MLB"
+      ],
+      "editor": "select"
+    },
+    "team": {
+      "title": "Team",
+      "type": "string",
+      "description": "Optional team abbreviation, city or nickname to disambiguate common names.",
+      "editor": "textfield"
+    },
+    "lookups": {
+      "title": "Lookups",
+      "type": "array",
+      "description": "Batch of up to 100 objects: { \"player\": \"...\", \"league\": \"nfl|nba|nhl|mlb|auto\", \"team\": \"...\" }. Overrides the single player fields.",
+      "editor": "json",
+      "maxItems": 100,
+      "prefill": [
+        {
+          "player": "Patrick Mahomes",
+          "league": "nfl"
+        },
+        {
+          "player": "Nikola Jokic",
+          "league": "nba"
+        },
+        {
+          "player": "Connor McDavid",
+          "league": "nhl"
+        }
+      ]
+    },
+    "concurrency": {
+      "title": "Concurrency",
+      "type": "integer",
+      "description": "Parallel lookups.",
+      "default": 5,
+      "minimum": 1,
+      "maximum": 10,
+      "editor": "number"
+    }
+  }
+}
