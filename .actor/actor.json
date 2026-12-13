@@ -9,7 +9,7 @@
   },
   "usesStandbyMode": true,
   "minMemoryMbytes": 512,
-  "dockerfile": "../Dockerfile",
+  "dockerfile": "./Dockerfile",
   "readme": "../README.md",
   "input": "./input_schema.json",
   "output": "./output_schema.json",

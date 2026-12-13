@@ -1,5 +1,6 @@
-FROM apify/actor-node:24
+FROM node:24-slim
+WORKDIR /app
 COPY package*.json ./
 RUN npm ci --omit=dev --no-audit --no-fund
-COPY . ./
-CMD ["npm", "start"]
+COPY src ./src
+CMD ["node", "src/stdio.js"]
