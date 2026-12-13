@@ -1,7 +1,7 @@
 {
   "actorOutputSchemaVersion": 1,
   "title": "Fantasy availability results",
-  "description": "One record per player lookup: status, next game and START / MONITOR / PIVOT / SIT.",
+  "description": "One record per player lookup: status, next game, START / MONITOR / PIVOT / SIT, and recheckAfter / recheckReason for MONITOR / PIVOT players.",
   "properties": {
     "results": {
       "type": "string",

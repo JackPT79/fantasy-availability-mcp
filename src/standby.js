@@ -1,6 +1,7 @@
 import { createServer } from 'node:http';
 import { LEAGUE_IDS } from './espn.js';
 import { SERVER_INFO, createRpc, rpcError } from './mcp.js';
+import { lineupEnvelope } from './recheck.js';
 import { MAX_BATCH, checkLookup, checkLookups } from './schema.js';
 
 const MAX_BODY = 1_000_000;
@@ -49,7 +50,7 @@ export function createHandler(svc, log) {
     if (pathname === '/' && method === 'GET') {
       if (req.headers['x-apify-container-server-readiness-probe']) return send(res, 200, 'Readiness probe OK\n', 'text/plain');
       return send(res, 200, {
-        name: SERVER_INFO.name, mode: 'standby', leagues: LEAGUE_IDS,
+        name: SERVER_INFO.name, version: SERVER_INFO.version, mode: 'standby', leagues: LEAGUE_IDS,
         endpoints: ['GET /availability?player=&league=&team=', 'POST /availability', 'GET /injuries?league=&team=', 'POST /mcp'],
         pricing: '$0.01 per resolved player lookup, $0 for UNKNOWN',
       });
@@ -66,7 +67,7 @@ export function createHandler(svc, log) {
       if (!checked.ok) return send(res, 400, { error: checked.error });
       const single = !Array.isArray(checked.value);
       const results = await svc.lookupMany(single ? [checked.value] : checked.value);
-      return send(res, 200, single ? results[0] : { results });
+      return send(res, 200, single ? results[0] : lineupEnvelope(results));
     }
     if (pathname === '/injuries' && method === 'GET') {
       const league = url.searchParams.get('league');

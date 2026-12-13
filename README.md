@@ -6,7 +6,8 @@ Built for AI agents (Claude, Cursor, any MCP client) and fantasy tools that need
 ## Why this one
 
 - **Decision layer, not raw injury dumps.** Every player comes back with an explicit `START / MONITOR / PIVOT / SIT` call and a reason.
-- **25-player batch lineup checks in one call** with `check_lineup_availability`.
+- **25-player batch lineup checks in one call** with `check_lineup_availability`, plus a single `earliestRecheckAfter` for the whole lineup.
+- **Know when to check back, without polling.** `MONITOR` / `PIVOT` players get `recheckAfter` (ISO-8601 UTC) and `recheckReason`: the moment each league's pre-game news lands, so an agent checks back once at the exact pre-game inactives window instead of polling all morning. NFL 90 min before kickoff, NBA and NHL 30 min before tipoff / puck drop, MLB 60 min before first pitch. If you are already inside that window, `recheckAfter` is `null` and `recheckReason` says to recheck now before lock. `START`, `SIT`, `UNKNOWN` and games in progress or final return `null`.
 - **All 4 major leagues in one tool:** NFL, NBA, NHL and MLB.
 - **$0 on `UNKNOWN`:** unresolved players and errors are never charged, and `get_team_injuries` is free.
 - **Two ways to connect:** hosted Apify Standby HTTP/MCP, or local stdio MCP (free, no API key).
@@ -106,8 +107,8 @@ Nothing to install: point your MCP client at the Standby URL. Costs **$0.01 per 
 
 | Tool | What it does | Billed |
 | --- | --- | --- |
-| `check_player_availability` | One player: status, injury note, expected return, next game, START/MONITOR/PIVOT/SIT. Args: `player`, `league` (`nfl` `nba` `nhl` `mlb` `auto`), `team` | $0.01 if resolved |
-| `check_lineup_availability` | Same for up to 25 players: `players: [{ player, league?, team? }]` | $0.01 per resolved player |
+| `check_player_availability` | One player: status, injury note, expected return, next game, START/MONITOR/PIVOT/SIT, `recheckAfter` / `recheckReason`. Args: `player`, `league` (`nfl` `nba` `nhl` `mlb` `auto`), `team` | $0.01 if resolved |
+| `check_lineup_availability` | Same for up to 25 players: `players: [{ player, league?, team? }]`. Returns `{ results, earliestRecheckAfter }` | $0.01 per resolved player |
 | `get_team_injuries` | Current injury report for a team or a whole league. Args: `league`, `team?` | free |
 
 Try asking your agent: *"Check my lineup: Patrick Mahomes, Josh Allen (BUF), Nikola Jokic, Connor McDavid. Who should I sit?"*
@@ -148,6 +149,8 @@ curl -H "Authorization: Bearer $APIFY_TOKEN" \
   "nextGame": { "opponent": "Cleveland Browns", "opponentAbbr": "CLE", "homeAway": "away", "startTime": "2026-12-13T18:00Z", "gameStatus": "scheduled" },
   "recommendation": "MONITOR",
   "reason": "Questionable. Check pre-game actives before lock.",
+  "recheckAfter": "2026-12-13T16:30:00.000Z",
+  "recheckReason": "NFL official inactives drop ~90 min before kickoff.",
   "confidence": "high",
   "checkedAt": "2026-12-13T00:39:50.102Z",
   "sourceUrl": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/injuries",
@@ -156,6 +159,8 @@ curl -H "Authorization: Bearer $APIFY_TOKEN" \
 ```
 
 `confidence`: `high` exact name match with injury and schedule data, `medium` partial or ambiguous name (the `reason` lists the other matches), `low` the schedule fetch failed or the player was only found on an injury report.
+
+Batch `POST /availability` returns `{ results, earliestRecheckAfter }`.
 
 `nextGame` looks 8 days ahead. No game in that window (bye week, offseason) means `SIT`.
 

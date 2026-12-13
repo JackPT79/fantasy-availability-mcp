@@ -1,8 +1,9 @@
 import { LEAGUE_IDS } from './espn.js';
+import { lineupEnvelope } from './recheck.js';
 import { MAX_LINEUP, checkLookup, checkLookups } from './schema.js';
 
 const PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
-export const SERVER_INFO = { name: 'fantasy-availability-mcp', version: '1.0.0' };
+export const SERVER_INFO = { name: 'fantasy-availability-mcp', version: '1.1.0' };
 const LEAGUE_PROP = { type: 'string', enum: ['auto', ...LEAGUE_IDS], default: 'auto', description: 'nfl, nba, nhl, mlb or auto (search all four).' };
 const LOOKUP_PROPS = {
   player: { type: 'string', description: 'Player name, e.g. "Patrick Mahomes". Partial and accent-insensitive.' },
@@ -13,12 +14,12 @@ const LOOKUP_PROPS = {
 export const TOOLS = [
   {
     name: 'check_player_availability',
-    description: 'Injury status, next game and START / MONITOR / PIVOT / SIT call for one NFL, NBA, NHL or MLB player. Billed per resolved player.',
+    description: 'Injury status, next game and START / MONITOR / PIVOT / SIT call for one NFL, NBA, NHL or MLB player. MONITOR / PIVOT results include recheckAfter (ISO UTC) and recheckReason: when the league pre-game inactives/lineups land, so you check back once instead of polling. Billed per resolved player.',
     inputSchema: { type: 'object', properties: LOOKUP_PROPS, required: ['player'], additionalProperties: false },
   },
   {
     name: 'check_lineup_availability',
-    description: `Same as check_player_availability for up to ${MAX_LINEUP} players at once. Billed per resolved player.`,
+    description: `Same as check_player_availability for up to ${MAX_LINEUP} players at once. Returns { results, earliestRecheckAfter }: the single earliest recheckAfter across the lineup (null if none). Billed per resolved player.`,
     inputSchema: {
       type: 'object',
       properties: { players: { type: 'array', maxItems: MAX_LINEUP, items: { type: 'object', properties: LOOKUP_PROPS, required: ['player'], additionalProperties: false } } },
@@ -55,7 +56,7 @@ export function createRpc(svc) {
     }
     if (name === 'check_lineup_availability') {
       const q = checkLookups(args.players, MAX_LINEUP);
-      return q.ok ? toolResult(await svc.lookupMany(q.value)) : toolFail(q.error);
+      return q.ok ? toolResult(lineupEnvelope(await svc.lookupMany(q.value))) : toolFail(q.error);
     }
     if (name === 'get_team_injuries') {
       if (!LEAGUE_IDS.includes(args.league)) return toolFail(`league must be one of ${LEAGUE_IDS.join(', ')}.`);

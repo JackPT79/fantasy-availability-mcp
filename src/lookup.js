@@ -1,6 +1,7 @@
 import { LEAGUE_IDS, injuriesUrl } from './espn.js';
 import { decide, mapStatus } from './decision.js';
 import { nameScore, normalizeName, teamMatches } from './normalize.js';
+import { recheck } from './recheck.js';
 
 const SKIPPED_GAME = /postponed|canceled|cancelled/;
 
@@ -9,7 +10,7 @@ const base = (query, index) => ({
   query: query.player ?? null,
   playerName: null, playerId: null, league: null, team: null, position: null,
   status: 'UNKNOWN', injuryNote: null, expectedReturn: null, nextGame: null,
-  recommendation: 'UNKNOWN', reason: '', confidence: 'low',
+  recommendation: 'UNKNOWN', reason: '', recheckAfter: null, recheckReason: null, confidence: 'low',
   checkedAt: new Date().toISOString(), sourceUrl: null, error: null,
 });
 
@@ -76,7 +77,7 @@ export function createLookup({ espn }) {
         playerName: candidate.name, playerId: candidate.athleteId, league,
         team: team?.displayName ?? null, position: row?.position ?? candidate.position,
         status, injuryNote: row && status !== 'ACTIVE' ? injuryNote(row) : null, expectedReturn: row && status !== 'ACTIVE' ? row.returnDate : null,
-        nextGame, recommendation,
+        nextGame, recommendation, ...recheck({ recommendation, league, nextGame }),
         reason: [reason, row ? null : 'Not on the injury report.', ambiguous ? `Ambiguous name, also matches ${alternatives.map((a) => `${a.name} (${a.team?.abbr ?? a.league})`).join(', ')}; pass team to pin it.` : null].filter(Boolean).join(' '),
         confidence: games === null || found.fromReport ? 'low' : score === 3 && !ambiguous ? 'high' : 'medium',
         sourceUrl: injuriesUrl(league),

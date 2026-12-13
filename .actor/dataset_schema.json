@@ -139,6 +139,18 @@
         "example": "Questionable. Check pre-game actives before lock.",
         "nullable": true
       },
+      "recheckAfter": {
+        "type": "string",
+        "description": "When to check back (ISO 8601 UTC) for MONITOR / PIVOT players before a scheduled game: NFL 90 min, NBA/NHL 30 min, MLB 60 min before start. Null otherwise or when already inside that window.",
+        "example": "2027-01-03T16:30:00.000Z",
+        "nullable": true
+      },
+      "recheckReason": {
+        "type": "string",
+        "description": "Why to recheck at recheckAfter, or a note that the pre-game actives window is already open.",
+        "example": "NFL official inactives drop ~90 min before kickoff.",
+        "nullable": true
+      },
       "confidence": {
         "type": "string",
         "description": "Match and data confidence.",
@@ -186,6 +198,8 @@
           "status",
           "recommendation",
           "reason",
+          "recheckAfter",
+          "recheckReason",
           "injuryNote",
           "expectedReturn",
           "nextGame",
@@ -222,6 +236,14 @@
           },
           "reason": {
             "label": "Reason",
+            "format": "text"
+          },
+          "recheckAfter": {
+            "label": "Recheck After",
+            "format": "date"
+          },
+          "recheckReason": {
+            "label": "Recheck Reason",
             "format": "text"
           },
           "injuryNote": {
