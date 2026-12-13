@@ -51,7 +51,7 @@ export function createHandler(svc, log) {
       return send(res, 200, {
         name: SERVER_INFO.name, mode: 'standby', leagues: LEAGUE_IDS,
         endpoints: ['GET /availability?player=&league=&team=', 'POST /availability', 'GET /injuries?league=&team=', 'POST /mcp'],
-        pricing: '$0.001 per resolved player lookup, $0 for UNKNOWN',
+        pricing: '$0.01 per resolved player lookup, $0 for UNKNOWN',
       });
     }
     if (pathname === '/mcp') {

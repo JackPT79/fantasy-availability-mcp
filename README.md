@@ -3,6 +3,14 @@
 **Is my player playing? One call: injury status, next game, and a START / MONITOR / PIVOT / SIT call.**
 Built for AI agents (Claude, Cursor, any MCP client) and fantasy tools that need a live NFL injury report API plus NBA, NHL and MLB availability, without scraping.
 
+## Why this one
+
+- **Decision layer, not raw injury dumps.** Every player comes back with an explicit `START / MONITOR / PIVOT / SIT` call and a reason.
+- **25-player batch lineup checks in one call** with `check_lineup_availability`.
+- **All 4 major leagues in one tool:** NFL, NBA, NHL and MLB.
+- **$0 on `UNKNOWN`:** unresolved players and errors are never charged, and `get_team_injuries` is free.
+- **Two ways to connect:** hosted Apify Standby HTTP/MCP, or local stdio MCP (free, no API key).
+
 - **Any player, not just injured ones.** Healthy players resolve too (ESPN athlete search + league injury report), so a lineup check never comes back empty.
 - **Start/sit decision layer.** `ACTIVE` -> `START`, `QUESTIONABLE` / `DAY_TO_DAY` -> `MONITOR`, `DOUBTFUL` -> `PIVOT`, `OUT` / `IR` / `PUP` / `SUSPENDED` or no game (bye, offseason) -> `SIT`.
 - **Next game included:** opponent, home/away, start time, game status.
@@ -13,7 +21,7 @@ Data source: ESPN's public injury report, scoreboard and player search. Injury r
 
 ## Pricing
 
-**$0.001 per player lookup** (event `player-lookup`), charged only when the player resolves. `UNKNOWN` results, errors and `get_team_injuries` are free. 1,000 lineup checks cost $1.
+**$0.01 per resolved player lookup** (event `player-lookup`), charged only when the player resolves. `UNKNOWN` results, errors and `get_team_injuries` are free. 1,000 resolved lineup checks cost $10.
 
 ## Single-tenant Standby
 
@@ -27,7 +35,7 @@ Every request needs `Authorization: Bearer <your Apify token>`.
 
 ## MCP setup
 
-Two ways to connect: run it **locally over stdio** (free, no API key, no Apify account) or use the **hosted Apify Standby** endpoint (zero local setup, $0.001 per resolved player lookup).
+Two ways to connect: run it **locally over stdio** (free, no API key, no Apify account) or use the **hosted Apify Standby** endpoint (zero local setup, $0.01 per resolved player lookup).
 
 ### Local stdio (free, no API key)
 
@@ -65,7 +73,7 @@ The stdio server speaks newline-delimited JSON-RPC 2.0 on stdin/stdout and write
 
 ### Hosted Apify Standby MCP (zero local setup)
 
-Nothing to install: point your MCP client at the Standby URL. Costs **$0.001 per resolved player lookup**; `UNKNOWN` results and `get_team_injuries` are free. Needs your Apify token.
+Nothing to install: point your MCP client at the Standby URL. Costs **$0.01 per resolved player lookup**; `UNKNOWN` results and `get_team_injuries` are free. Needs your Apify token.
 
 **Cursor** (`~/.cursor/mcp.json`):
 
@@ -98,8 +106,8 @@ Nothing to install: point your MCP client at the Standby URL. Costs **$0.001 per
 
 | Tool | What it does | Billed |
 | --- | --- | --- |
-| `check_player_availability` | One player: status, injury note, expected return, next game, START/MONITOR/PIVOT/SIT. Args: `player`, `league` (`nfl` `nba` `nhl` `mlb` `auto`), `team` | $0.001 if resolved |
-| `check_lineup_availability` | Same for up to 25 players: `players: [{ player, league?, team? }]` | $0.001 per resolved player |
+| `check_player_availability` | One player: status, injury note, expected return, next game, START/MONITOR/PIVOT/SIT. Args: `player`, `league` (`nfl` `nba` `nhl` `mlb` `auto`), `team` | $0.01 if resolved |
+| `check_lineup_availability` | Same for up to 25 players: `players: [{ player, league?, team? }]` | $0.01 per resolved player |
 | `get_team_injuries` | Current injury report for a team or a whole league. Args: `league`, `team?` | free |
 
 Try asking your agent: *"Check my lineup: Patrick Mahomes, Josh Allen (BUF), Nikola Jokic, Connor McDavid. Who should I sit?"*
