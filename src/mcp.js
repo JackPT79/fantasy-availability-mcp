@@ -3,7 +3,7 @@ import { lineupEnvelope } from './recheck.js';
 import { MAX_LINEUP, checkLookup, checkLookups } from './schema.js';
 
 const PROTOCOLS = ['2025-06-18', '2025-03-26', '2024-11-05'];
-export const SERVER_INFO = { name: 'fantasy-availability-mcp', version: '1.1.0' };
+export const SERVER_INFO = { name: 'fantasy-availability-mcp', version: '1.2.0' };
 const LEAGUE_PROP = { type: 'string', enum: ['auto', ...LEAGUE_IDS], default: 'auto', description: 'nfl, nba, nhl, mlb or auto (search all four).' };
 const LOOKUP_PROPS = {
   player: { type: 'string', description: 'Player name, e.g. "Patrick Mahomes". Partial and accent-insensitive.' },

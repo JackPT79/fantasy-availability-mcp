@@ -3,7 +3,7 @@
   "name": "fantasy-availability-mcp",
   "title": "Fantasy Availability MCP: NFL, NBA, NHL, MLB Injury & Start/Sit",
   "description": "START / MONITOR / PIVOT / SIT decision per player, 25-player batch lineup checks, NFL, NBA, NHL and MLB. Standby HTTP + MCP server for AI agents plus local stdio MCP. $0.01 per resolved player lookup; UNKNOWN and get_team_injuries are $0.",
-  "version": "1.1",
+  "version": "1.2",
   "meta": {
     "generatedBy": "Cursor"
   },

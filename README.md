@@ -3,6 +3,74 @@
 **Is my player playing? One call: injury status, next game, and a START / MONITOR / PIVOT / SIT call.**
 Built for AI agents (Claude, Cursor, any MCP client) and fantasy tools that need a live NFL injury report API plus NBA, NHL and MLB availability, without scraping.
 
+## Try it in 60 seconds
+
+```bash
+npx -y github:JackPT79/fantasy-availability-mcp   # local MCP server over stdio, free, no API key
+```
+
+Your MCP client starts that command itself. Paste one of these configs.
+
+**Free trial on the hosted version:** the first **25 resolved lookups per Apify account are free**, then **$0.01 per resolved lookup**. `UNKNOWN` results and `get_team_injuries` are always free. The local stdio version is always free.
+
+### Free local stdio (npx, no API key)
+
+**Claude Desktop** (`claude_desktop_config.json`):
+
+```json
+{
+  "mcpServers": {
+    "fantasy-availability": {
+      "command": "npx",
+      "args": ["-y", "github:JackPT79/fantasy-availability-mcp"]
+    }
+  }
+}
+```
+
+**Cursor** (`~/.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "fantasy-availability": {
+      "command": "npx",
+      "args": ["-y", "github:JackPT79/fantasy-availability-mcp"]
+    }
+  }
+}
+```
+
+### Hosted Apify Standby (your Apify token)
+
+**Cursor** (`~/.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "fantasy-availability": {
+      "url": "https://nickatnite79--fantasy-availability-mcp.apify.actor/mcp",
+      "headers": { "Authorization": "Bearer YOUR_APIFY_TOKEN" }
+    }
+  }
+}
+```
+
+**Claude Desktop** (`claude_desktop_config.json`, via `mcp-remote`; the token is passed through `AUTH` so the space in `Bearer <token>` survives):
+
+```json
+{
+  "mcpServers": {
+    "fantasy-availability": {
+      "command": "npx",
+      "args": ["-y", "mcp-remote", "https://nickatnite79--fantasy-availability-mcp.apify.actor/mcp", "--header", "Authorization:${AUTH}"],
+      "env": { "AUTH": "Bearer YOUR_APIFY_TOKEN" }
+    }
+  }
+}
+```
+
+
 ## Why this one
 
 - **Decision layer, not raw injury dumps.** Every player comes back with an explicit `START / MONITOR / PIVOT / SIT` call and a reason.
@@ -22,7 +90,7 @@ Data source: ESPN's public injury report, scoreboard and player search. Injury r
 
 ## Pricing
 
-**$0.01 per resolved player lookup** (event `player-lookup`), charged only when the player resolves. `UNKNOWN` results, errors and `get_team_injuries` are free. 1,000 resolved lineup checks cost $10.
+**First 25 resolved lookups per Apify account are free** on the hosted version, then **$0.01 per resolved player lookup** (event `player-lookup`), charged only when the player resolves. `UNKNOWN` results, errors and `get_team_injuries` are free. 1,000 resolved lineup checks cost $10.
 
 ## Single-tenant Standby
 
@@ -74,7 +142,7 @@ The stdio server speaks newline-delimited JSON-RPC 2.0 on stdin/stdout and write
 
 ### Hosted Apify Standby MCP (zero local setup)
 
-Nothing to install: point your MCP client at the Standby URL. Costs **$0.01 per resolved player lookup**; `UNKNOWN` results and `get_team_injuries` are free. Needs your Apify token.
+Nothing to install: point your MCP client at the Standby URL. The first **25 resolved lookups per Apify account are free**, then **$0.01 per resolved player lookup**; `UNKNOWN` results and `get_team_injuries` are free. Needs your Apify token.
 
 **Cursor** (`~/.cursor/mcp.json`):
 
