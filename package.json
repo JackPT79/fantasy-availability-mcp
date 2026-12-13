@@ -9,11 +9,15 @@
   },
   "scripts": {
     "start": "node src/main.js",
-    "test": "node --test test/*.test.js"
+    "test": "node --test test/*.test.js",
+    "mcp": "node src/stdio.js"
   },
   "dependencies": {
     "apify": "^3.7.0",
     "undici": "^7.0.0",
     "ajv": "^8.17.1"
+  },
+  "bin": {
+    "fantasy-availability-mcp": "./src/stdio.js"
   }
 }

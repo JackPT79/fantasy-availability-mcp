@@ -27,6 +27,46 @@ Every request needs `Authorization: Bearer <your Apify token>`.
 
 ## MCP setup
 
+Two ways to connect: run it **locally over stdio** (free, no API key, no Apify account) or use the **hosted Apify Standby** endpoint (zero local setup, $0.001 per resolved player lookup).
+
+### Local stdio (free, no API key)
+
+Runs on your machine and calls ESPN's public endpoints directly. No Apify token or other key needed, and nothing is billed.
+
+```bash
+# from a clone of this repo
+git clone https://github.com/JackPT79/fantasy-availability-mcp.git
+cd fantasy-availability-mcp && npm install
+npm run mcp            # same as: node src/stdio.js
+```
+
+Or straight from GitHub with npx:
+
+```bash
+npx -y github:JackPT79/fantasy-availability-mcp
+```
+
+**Claude Desktop** (`claude_desktop_config.json`) or **Cursor** (`~/.cursor/mcp.json`):
+
+```json
+{
+  "mcpServers": {
+    "fantasy-availability": {
+      "command": "npx",
+      "args": ["-y", "github:JackPT79/fantasy-availability-mcp"]
+    }
+  }
+}
+```
+
+From a local clone, use `"command": "node"` with `"args": ["/absolute/path/to/fantasy-availability-mcp/src/stdio.js"]` instead.
+
+The stdio server speaks newline-delimited JSON-RPC 2.0 on stdin/stdout and writes diagnostics only to stderr. It exposes the same three tools as the hosted server.
+
+### Hosted Apify Standby MCP (zero local setup)
+
+Nothing to install: point your MCP client at the Standby URL. Costs **$0.001 per resolved player lookup**; `UNKNOWN` results and `get_team_injuries` are free. Needs your Apify token.
+
 **Cursor** (`~/.cursor/mcp.json`):
 
 ```json
