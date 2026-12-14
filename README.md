@@ -241,7 +241,7 @@ Batch `POST /availability` returns `{ results, earliestRecheckAfter }`.
 
 ## Normal runs (batch mode)
 
-Not using Standby? Run the Actor with `{ "lookups": [{ "player": "Patrick Mahomes", "league": "nfl" }] }` (up to 100) and read one record per lookup from the dataset. Unknown input keys are rejected.
+Not using Standby? Run the Actor with `{ "lookups": [{ "player": "Patrick Mahomes", "league": "nfl" }] }` (up to 100) and read one record per lookup from the dataset. Unknown input fields are ignored with a warning, and the run still finishes.
 
 ## Input
 
@@ -251,7 +251,7 @@ For normal (non-Standby) runs. Click Start with the defaults to run a 3-player d
 | --- | --- | --- |
 | `player` | string | One player name, e.g. `Patrick Mahomes`. Partial and accent-insensitive. |
 | `league` | enum | `auto` (default), `nfl`, `nba`, `nhl`, `mlb`. |
-| `team` | string | Optional abbreviation, city or nickname to disambiguate common names. |
+| `team` | string | Optional team name, city, nickname or abbreviation to tell apart players who share a name, e.g. `KC` or `Chiefs`. |
 | `lookups` | array | Up to 100 `{ "player", "league", "team" }` objects. Overrides the single-player fields. |
 | `concurrency` | integer | Parallel lookups, 1 to 10 (default 5). |
 

@@ -8,14 +8,14 @@
     "player": {
       "title": "Player",
       "type": "string",
-      "description": "Single player name, e.g. Patrick Mahomes. Partial and accent-insensitive. Leave empty to use the demo batch in Lookups.",
+      "description": "Player name to check, as plain text. Full names work best; partial names and names without accents also match. Example: \"Patrick Mahomes\". Leave empty to use the batch in the Lookups field.",
       "editor": "textfield",
       "example": "Patrick Mahomes"
     },
     "league": {
       "title": "League",
       "type": "string",
-      "description": "League to search for the single player. auto searches NFL, NBA, NHL and MLB.",
+      "description": "League to search for the single player. Pick one of auto, nfl, nba, nhl or mlb; auto (the default) searches NFL, NBA, NHL and MLB. Example: \"nfl\".",
       "default": "auto",
       "enum": [
         "auto",
@@ -37,14 +37,14 @@
     "team": {
       "title": "Team",
       "type": "string",
-      "description": "Optional team abbreviation, city or nickname to disambiguate common names, e.g. KC or BUF.",
+      "description": "Optional team name, city, nickname or abbreviation, used only to tell apart players who share a name. Example: \"KC\" or \"Chiefs\".",
       "editor": "textfield",
       "example": "KC"
     },
     "lookups": {
       "title": "Lookups (batch)",
       "type": "array",
-      "description": "Batch of up to 100 objects: { \"player\": \"...\", \"league\": \"nfl|nba|nhl|mlb|auto\", \"team\": \"...\" }. Overrides the single player fields. Prefilled with a 3-player demo.",
+      "description": "Batch of up to 100 players, as a JSON array of objects. Each object has \"player\" (player name, required), optional \"league\" (auto, nfl, nba, nhl or mlb) and optional \"team\" (team name or abbreviation). When filled, it replaces the single Player, League and Team fields. Example: [{ \"player\": \"Patrick Mahomes\", \"league\": \"nfl\" }, { \"player\": \"Nikola Jokic\", \"league\": \"nba\" }].",
       "editor": "json",
       "maxItems": 100,
       "prefill": [
@@ -75,7 +75,7 @@
     "concurrency": {
       "title": "Concurrency",
       "type": "integer",
-      "description": "Parallel lookups, 1 to 10. Default 5.",
+      "description": "How many lookups run at the same time. Whole number from 1 to 10; default 5. Example: 5.",
       "default": 5,
       "minimum": 1,
       "maximum": 10,
