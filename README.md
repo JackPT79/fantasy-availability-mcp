@@ -1,5 +1,7 @@
 # NFL Injury Report & Fantasy Start/Sit API: Is My Player Playing? (NBA, NHL, MLB)
 
+[![fantasy-availability-mcp MCP server](https://glama.ai/mcp/servers/JackPT79/fantasy-availability-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JackPT79/fantasy-availability-mcp)
+
 **Is my player playing?** One call returns the player's live ESPN injury status, their next game, and a fantasy start/sit call: **START / MONITOR / PIVOT / SIT**, with the reason.
 
 An NFL injury report API for AI agents (Claude, Cursor, any MCP client) and fantasy tools, covering NBA, NHL and MLB too. Look up one player, check a lineup of up to 25 players, or pull the injury report for a team or a whole league.
