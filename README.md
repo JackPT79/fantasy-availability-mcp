@@ -1,4 +1,4 @@
-# Fantasy Football MCP: NFL, NBA, NHL & MLB Injury Report + Start/Sit API
+# Fantasy Availability MCP: NFL, NBA, NHL & MLB Injury Report + Start/Sit API
 
 **Is my player playing? One call: injury status, next game, and a START / MONITOR / PIVOT / SIT call.**
 Built for AI agents (Claude, Cursor, any MCP client) and fantasy tools that need a live NFL injury report API plus NBA, NHL and MLB availability, without scraping.
@@ -235,6 +235,38 @@ Batch `POST /availability` returns `{ results, earliestRecheckAfter }`.
 ## Normal runs (batch mode)
 
 Not using Standby? Run the Actor with `{ "lookups": [{ "player": "Patrick Mahomes", "league": "nfl" }] }` (up to 100) and read one record per lookup from the dataset. Unknown input keys are rejected.
+
+## Input
+
+For normal (non-Standby) runs. Click Start with the defaults to run a 3-player demo.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `player` | string | One player name, e.g. `Patrick Mahomes`. Partial and accent-insensitive. |
+| `league` | enum | `auto` (default), `nfl`, `nba`, `nhl`, `mlb`. |
+| `team` | string | Optional abbreviation, city or nickname to disambiguate common names. |
+| `lookups` | array | Up to 100 `{ "player", "league", "team" }` objects. Overrides the single-player fields. |
+| `concurrency` | integer | Parallel lookups, 1 to 10 (default 5). |
+
+```json
+{ "lookups": [{ "player": "Patrick Mahomes", "league": "nfl" }, { "player": "Nikola Jokic", "league": "nba" }] }
+```
+
+## Output
+
+One dataset record per lookup (see the example response below): `status`, `recommendation` (`START` / `MONITOR` / `PIVOT` / `SIT`), `reason`, `injuryNote`, `expectedReturn`, `nextGame`, `recheckAfter`, `recheckReason`, `confidence`, `checkedAt`, `sourceUrl`, `error`. Download as JSON, CSV or Excel from the Output tab or the dataset API.
+
+## FAQ
+
+**How much does it cost?** The first 25 resolved lookups per Apify account are free, then $0.01 per resolved lookup. `UNKNOWN` results and `get_team_injuries` are free.
+
+**Where does the data come from?** ESPN's public injury report, scoreboard and player search. No login, no scraping of private data.
+
+**How fresh is it?** Responses are cached for 60 seconds. Injury reports are only as fresh as ESPN's, so check pre-game inactives before lineup lock.
+
+**Which leagues?** NFL, NBA, NHL and MLB. No college.
+
+**Do I need Standby?** No. Normal runs take a list of players and write results to a dataset. Standby is for AI agents and real-time HTTP/MCP calls.
 
 ## Limits
 

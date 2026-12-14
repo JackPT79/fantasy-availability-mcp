@@ -52,7 +52,7 @@ export function createHandler(svc, log) {
       return send(res, 200, {
         name: SERVER_INFO.name, version: SERVER_INFO.version, mode: 'standby', leagues: LEAGUE_IDS,
         endpoints: ['GET /availability?player=&league=&team=', 'POST /availability', 'GET /injuries?league=&team=', 'POST /mcp'],
-        pricing: '$0.01 per resolved player lookup, $0 for UNKNOWN',
+        pricing: 'First 25 resolved lookups per Apify account free, then $0.01 per resolved player lookup; $0 for UNKNOWN and get_team_injuries',
       });
     }
     if (pathname === '/mcp') {
@@ -86,7 +86,27 @@ export function createHandler(svc, log) {
     });
 }
 
-export function startStandby({ svc, log, port }) {
-  const server = createServer(createHandler(svc, log));
+/**
+ * Starts the Standby server. When idleMs is set and no (non-probe) request is in flight for idleMs,
+ * onIdle() is called once so the caller can exit cleanly (run ends SUCCEEDED instead of being killed).
+ */
+export function startStandby({ svc, log, port, idleMs = 0, onIdle = () => {} }) {
+  const handler = createHandler(svc, log);
+  let inflight = 0;
+  let lastActivity = Date.now();
+  const server = createServer((req, res) => {
+    if (!req.headers['x-apify-container-server-readiness-probe']) {
+      inflight += 1;
+      lastActivity = Date.now();
+      res.on('close', () => { inflight -= 1; lastActivity = Date.now(); });
+    }
+    handler(req, res);
+  });
+  if (idleMs > 0) {
+    const timer = setInterval(() => {
+      if (inflight === 0 && Date.now() - lastActivity >= idleMs) { clearInterval(timer); onIdle(); }
+    }, Math.max(50, Math.min(1000, idleMs / 4)));
+    server.on('close', () => clearInterval(timer));
+  }
   return new Promise((resolve) => server.listen(port, () => { log.info(`Standby server listening on ${port}`); resolve(server); }));
 }

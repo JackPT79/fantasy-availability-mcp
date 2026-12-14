@@ -1,6 +1,6 @@
 {
-  "title": "Fantasy Availability input",
-  "description": "Look up one player or a batch. In Standby mode use the HTTP or MCP endpoints instead; this input is for normal runs.",
+  "title": "Fantasy Availability: player lookups",
+  "description": "Check one player or a batch (up to 100) for NFL, NBA, NHL and MLB availability. Each lookup returns status, next game and a START / MONITOR / PIVOT / SIT call. Leave everything as is and click Start for a 3-player demo. In Standby mode use the HTTP or MCP endpoints instead; this input is for normal runs.",
   "type": "object",
   "schemaVersion": 1,
   "additionalProperties": false,
@@ -57,7 +57,31 @@
           "player": "Connor McDavid",
           "league": "nhl"
         }
-      ]
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "player": {
+            "type": "string"
+          },
+          "league": {
+            "type": "string",
+            "enum": [
+              "auto",
+              "nfl",
+              "nba",
+              "nhl",
+              "mlb"
+            ]
+          },
+          "team": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "player"
+        ]
+      }
     },
     "concurrency": {
       "title": "Concurrency",

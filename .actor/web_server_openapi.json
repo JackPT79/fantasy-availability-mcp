@@ -1,0 +1,284 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Fantasy Availability MCP",
+    "version": "1.3.0",
+    "description": "Player availability (injury status, next game, START/MONITOR/PIVOT/SIT) for NFL, NBA, NHL and MLB. Send your Apify token as a Bearer token."
+  },
+  "servers": [
+    {
+      "url": "https://nickatnite79--fantasy-availability-mcp.apify.actor"
+    }
+  ],
+  "security": [
+    {
+      "bearerAuth": []
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "bearerAuth": {
+        "type": "http",
+        "scheme": "bearer"
+      }
+    }
+  },
+  "paths": {
+    "/availability": {
+      "get": {
+        "operationId": "getAvailability",
+        "summary": "Availability for one player",
+        "parameters": [
+          {
+            "name": "player",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string"
+            },
+            "example": "Patrick Mahomes"
+          },
+          {
+            "name": "league",
+            "in": "query",
+            "schema": {
+              "type": "string",
+              "enum": [
+                "auto",
+                "nfl",
+                "nba",
+                "nhl",
+                "mlb"
+              ]
+            }
+          },
+          {
+            "name": "team",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Availability record",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "operationId": "postAvailability",
+        "summary": "Availability for one player or a batch of up to 100",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "oneOf": [
+                  {
+                    "type": "object",
+                    "required": [
+                      "player"
+                    ],
+                    "properties": {
+                      "player": {
+                        "type": "string"
+                      },
+                      "league": {
+                        "type": "string",
+                        "enum": [
+                          "auto",
+                          "nfl",
+                          "nba",
+                          "nhl",
+                          "mlb"
+                        ],
+                        "default": "auto"
+                      },
+                      "team": {
+                        "type": "string"
+                      }
+                    }
+                  },
+                  {
+                    "type": "object",
+                    "required": [
+                      "lookups"
+                    ],
+                    "properties": {
+                      "lookups": {
+                        "type": "array",
+                        "maxItems": 100,
+                        "items": {
+                          "type": "object",
+                          "required": [
+                            "player"
+                          ],
+                          "properties": {
+                            "player": {
+                              "type": "string"
+                            },
+                            "league": {
+                              "type": "string",
+                              "enum": [
+                                "auto",
+                                "nfl",
+                                "nba",
+                                "nhl",
+                                "mlb"
+                              ],
+                              "default": "auto"
+                            },
+                            "team": {
+                              "type": "string"
+                            }
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Record, or { results, earliestRecheckAfter } for a batch",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/injuries": {
+      "get": {
+        "operationId": "getInjuries",
+        "summary": "Team or league injury report (free)",
+        "parameters": [
+          {
+            "name": "league",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "enum": [
+                "nfl",
+                "nba",
+                "nhl",
+                "mlb"
+              ]
+            }
+          },
+          {
+            "name": "team",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Injury list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "properties": {
+                    "error": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/mcp": {
+      "post": {
+        "operationId": "mcp",
+        "summary": "MCP Streamable HTTP endpoint (JSON-RPC 2.0)",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object"
+                }
+              }
+            }
+          },
+          "202": {
+            "description": "Notification accepted"
+          }
+        }
+      }
+    }
+  }
+}

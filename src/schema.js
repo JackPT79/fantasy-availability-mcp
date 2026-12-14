@@ -46,3 +46,12 @@ export function parseActorInput(raw) {
   const checked = checkLookups(list.map((l) => Object.fromEntries(Object.entries(l).filter(([, v]) => v !== undefined))), MAX_BATCH);
   return checked.ok ? { ok: true, lookups: checked.value, concurrency } : checked;
 }
+
+/** Demo lookup used when a normal run starts with no player and no lookups, so a bare Run click still succeeds. */
+export const DEMO_LOOKUPS = [{ player: 'Patrick Mahomes', league: 'nfl' }];
+
+export function withDemoLookups(raw) {
+  const input = raw ?? {};
+  const empty = !input.player && !(Array.isArray(input.lookups) && input.lookups.length);
+  return empty ? { ...input, lookups: DEMO_LOOKUPS } : input;
+}

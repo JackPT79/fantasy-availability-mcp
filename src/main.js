@@ -2,7 +2,7 @@ import { Actor, log } from 'apify';
 import { chargeLookup } from './billing.js';
 import { createEspn } from './espn.js';
 import { createLookup } from './lookup.js';
-import { parseActorInput } from './schema.js';
+import { parseActorInput, withDemoLookups } from './schema.js';
 import { startStandby } from './standby.js';
 import { TRIAL_STORE, createTrial } from './trial.js';
 
@@ -25,12 +25,31 @@ async function openTrial() {
 const trial = await openTrial();
 const bill = (record) => chargeLookup(record, trial);
 
+// Standby runs exit with code 0 (SUCCEEDED) when idle, aborted, or migrating, never by being killed mid-request.
+const STANDBY_IDLE_MS = Number(process.env.STANDBY_IDLE_SECS || 240) * 1000;
+
 if (process.env.APIFY_META_ORIGIN === 'STANDBY') {
   const port = Number(process.env.ACTOR_STANDBY_PORT || process.env.APIFY_CONTAINER_PORT || 4321);
   const billed = (queries, opts) => lookupMany(queries, { ...opts, onResult: (r) => bill(r) });
-  await startStandby({ svc: { lookupMany: billed, teamInjuries }, log, port });
+  let server;
+  let closing = false;
+  const shutdown = async (reason) => {
+    if (closing) return;
+    closing = true;
+    log.info(`Standby shutting down: ${reason}`);
+    server?.close();
+    await Actor.exit({ statusMessage: `Standby stopped: ${reason}` });
+  };
+  Actor.on('aborting', () => shutdown('aborting'));
+  Actor.on('migrating', () => shutdown('migrating'));
+  process.once('SIGTERM', () => shutdown('SIGTERM'));
+  process.once('SIGINT', () => shutdown('SIGINT'));
+  server = await startStandby({
+    svc: { lookupMany: billed, teamInjuries }, log, port,
+    idleMs: STANDBY_IDLE_MS, onIdle: () => shutdown('idle'),
+  });
 } else {
-  const parsed = parseActorInput(await Actor.getInput());
+  const parsed = parseActorInput(withDemoLookups(await Actor.getInput()));
   if (!parsed.ok) await Actor.fail(`Invalid input: ${parsed.error}`);
   let resolved = 0;
   const results = await lookupMany(parsed.lookups, {
@@ -43,5 +62,5 @@ if (process.env.APIFY_META_ORIGIN === 'STANDBY') {
     },
   });
   log.info(`Done: ${resolved}/${results.length} players resolved.`);
-  await Actor.exit();
+  await Actor.exit({ statusMessage: `${resolved}/${results.length} players resolved` });
 }

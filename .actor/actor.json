@@ -2,18 +2,21 @@
   "actorSpecification": 1,
   "name": "fantasy-availability-mcp",
   "title": "Fantasy Availability MCP: NFL, NBA, NHL, MLB Injury & Start/Sit",
-  "description": "START / MONITOR / PIVOT / SIT decision per player, 25-player batch lineup checks, NFL, NBA, NHL and MLB. Standby HTTP + MCP server for AI agents plus local stdio MCP. $0.01 per resolved player lookup; UNKNOWN and get_team_injuries are $0.",
-  "version": "1.2",
+  "description": "START / MONITOR / PIVOT / SIT call per player for NFL, NBA, NHL and MLB: injury status, next game, recheckAfter and 25-player lineup checks. Standby HTTP + MCP server for AI agents, plus batch runs. First 25 lookups free, then $0.01.",
+  "version": "1.3",
   "meta": {
     "generatedBy": "Cursor"
   },
   "usesStandbyMode": true,
-  "minMemoryMbytes": 512,
+  "minMemoryMbytes": 256,
+  "defaultMemoryMbytes": 256,
   "dockerfile": "./Dockerfile",
   "readme": "../README.md",
   "input": "./input_schema.json",
   "output": "./output_schema.json",
   "storages": {
     "dataset": "./dataset_schema.json"
-  }
+  },
+  "webServerSchema": "./web_server_openapi.json",
+  "webServerMcpPath": "/mcp"
 }
