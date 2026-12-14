@@ -2,7 +2,7 @@ import { Actor, log } from 'apify';
 import { chargeLookup } from './billing.js';
 import { createEspn } from './espn.js';
 import { createLookup } from './lookup.js';
-import { parseActorInput, withDemoLookups } from './schema.js';
+import { normalizeRunInput } from './schema.js';
 import { startStandby } from './standby.js';
 import { TRIAL_STORE, createTrial } from './trial.js';
 
@@ -49,11 +49,18 @@ if (process.env.APIFY_META_ORIGIN === 'STANDBY') {
     idleMs: STANDBY_IDLE_MS, onIdle: () => shutdown('idle'),
   });
 } else {
-  const parsed = parseActorInput(withDemoLookups(await Actor.getInput()));
-  if (!parsed.ok) await Actor.fail(`Invalid input: ${parsed.error}`);
+  let rawInput = null;
+  try {
+    rawInput = await Actor.getInput();
+  } catch (err) {
+    log.warning(`Could not read input (${err.message}); running the demo lookup.`);
+  }
+  const { lookups, concurrency, warnings, errors } = normalizeRunInput(rawInput);
+  for (const w of warnings) log.warning(w);
+  for (const e of errors) await Actor.pushData(e);
   let resolved = 0;
-  const results = await lookupMany(parsed.lookups, {
-    concurrency: parsed.concurrency,
+  const results = await lookupMany(lookups, {
+    concurrency,
     onResult: async (record) => {
       const { deliver, limitReached } = await bill(record);
       if (deliver) await Actor.pushData(record);
@@ -61,6 +68,6 @@ if (process.env.APIFY_META_ORIGIN === 'STANDBY') {
       return limitReached;
     },
   });
-  log.info(`Done: ${resolved}/${results.length} players resolved.`);
+  log.info(`Done: ${resolved}/${results.length} players resolved${errors.length ? `, ${errors.length} invalid input entries` : ''}.`);
   await Actor.exit({ statusMessage: `${resolved}/${results.length} players resolved` });
 }

@@ -54,9 +54,42 @@ test('normal run: no input at all runs the demo lookup and exits 0', async () =>
   assert.equal(datasetItems(dir).length, 1);
 });
 
-test('normal run: invalid input fails with a non-zero exit', async () => {
-  const { exited } = spawnMain({ input: { league: 'cricket', player: 'X Y' } });
-  assert.notEqual((await exited).code, 0);
+test('normal run: invalid input degrades gracefully and still exits 0', async () => {
+  const { dir, exited } = spawnMain({ input: { league: 'cricket', player: 'X Y', bogus: 1 } });
+  const { code, out } = await exited;
+  assert.equal(code, 0, out);
+  assert.equal(datasetItems(dir).length, 1);
+});
+
+test('normal run: unusable lookups push an UNKNOWN error record and exit 0', async () => {
+  const { dir, exited } = spawnMain({ input: { lookups: [{ player: 'Patrick Mahomes', league: 'nfl' }, { league: 'nfl' }, 42] } });
+  const { code, out } = await exited;
+  assert.equal(code, 0, out);
+  const items = datasetItems(dir);
+  assert.equal(items.length, 3);
+  assert.equal(items.filter((i) => i.status === 'UNKNOWN' && i.error).length, 2);
+});
+
+test('normal run: the exact prefill input from input_schema.json succeeds with a non-empty dataset', async () => {
+  const schema = JSON.parse(readFileSync(new URL('../.actor/input_schema.json', import.meta.url), 'utf8'));
+  const prefill = {};
+  for (const [k, p] of Object.entries(schema.properties)) {
+    if ('prefill' in p) prefill[k] = p.prefill; else if ('default' in p) prefill[k] = p.default;
+  }
+  assert.deepEqual(Object.keys(prefill).sort(), ['concurrency', 'league', 'lookups']);
+  const { dir, exited } = spawnMain({ input: prefill });
+  const { code, out } = await exited;
+  assert.equal(code, 0, out);
+  assert.equal(datasetItems(dir).length, 3);
+});
+
+test('input schema: every field has title, description, editor and an example or prefill/default; no secret fields', () => {
+  const schema = JSON.parse(readFileSync(new URL('../.actor/input_schema.json', import.meta.url), 'utf8'));
+  for (const [k, p] of Object.entries(schema.properties)) {
+    for (const f of ['title', 'description', 'editor']) assert.ok(p[f], `${k} missing ${f}`);
+    assert.ok('example' in p || 'prefill' in p || 'default' in p, `${k} missing example/prefill`);
+    assert.ok(!/token|key|secret|password/i.test(k) || p.isSecret === true, `${k} should be isSecret`);
+  }
 });
 
 test('standby: exits 0 on its own after the idle timeout', async () => {

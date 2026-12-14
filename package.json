@@ -1,6 +1,6 @@
 {
   "name": "fantasy-availability-mcp",
-  "version": "1.3.0",
+  "version": "1.3.1",
   "private": true,
   "type": "module",
   "description": "Single-tenant Apify Standby HTTP + MCP server: NFL/NBA/NHL/MLB player availability, injury status, next game and start/sit decisions.",

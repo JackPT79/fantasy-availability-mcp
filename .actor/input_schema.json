@@ -1,6 +1,6 @@
 {
   "title": "Fantasy Availability: player lookups",
-  "description": "Check one player or a batch (up to 100) for NFL, NBA, NHL and MLB availability. Each lookup returns status, next game and a START / MONITOR / PIVOT / SIT call. Leave everything as is and click Start for a 3-player demo. In Standby mode use the HTTP or MCP endpoints instead; this input is for normal runs.",
+  "description": "Check one player or a batch (up to 100) for NFL, NBA, NHL and MLB availability. Each lookup returns status, next game and a START / MONITOR / PIVOT / SIT call. Leave everything as is and click Start to run the 3-player demo below. In Standby mode use the HTTP or MCP endpoints instead; this input is for normal runs.",
   "type": "object",
   "schemaVersion": 1,
   "additionalProperties": false,
@@ -8,13 +8,14 @@
     "player": {
       "title": "Player",
       "type": "string",
-      "description": "Single player name, e.g. Patrick Mahomes. Partial and accent-insensitive.",
-      "editor": "textfield"
+      "description": "Single player name, e.g. Patrick Mahomes. Partial and accent-insensitive. Leave empty to use the demo batch in Lookups.",
+      "editor": "textfield",
+      "example": "Patrick Mahomes"
     },
     "league": {
       "title": "League",
       "type": "string",
-      "description": "League to search. auto searches NFL, NBA, NHL and MLB.",
+      "description": "League to search for the single player. auto searches NFL, NBA, NHL and MLB.",
       "default": "auto",
       "enum": [
         "auto",
@@ -30,18 +31,20 @@
         "NHL",
         "MLB"
       ],
-      "editor": "select"
+      "editor": "select",
+      "example": "nfl"
     },
     "team": {
       "title": "Team",
       "type": "string",
-      "description": "Optional team abbreviation, city or nickname to disambiguate common names.",
-      "editor": "textfield"
+      "description": "Optional team abbreviation, city or nickname to disambiguate common names, e.g. KC or BUF.",
+      "editor": "textfield",
+      "example": "KC"
     },
     "lookups": {
-      "title": "Lookups",
+      "title": "Lookups (batch)",
       "type": "array",
-      "description": "Batch of up to 100 objects: { \"player\": \"...\", \"league\": \"nfl|nba|nhl|mlb|auto\", \"team\": \"...\" }. Overrides the single player fields.",
+      "description": "Batch of up to 100 objects: { \"player\": \"...\", \"league\": \"nfl|nba|nhl|mlb|auto\", \"team\": \"...\" }. Overrides the single player fields. Prefilled with a 3-player demo.",
       "editor": "json",
       "maxItems": 100,
       "prefill": [
@@ -57,16 +60,27 @@
           "player": "Connor McDavid",
           "league": "nhl"
         }
+      ],
+      "example": [
+        {
+          "player": "Patrick Mahomes",
+          "league": "nfl"
+        },
+        {
+          "player": "Nikola Jokic",
+          "league": "nba"
+        }
       ]
     },
     "concurrency": {
       "title": "Concurrency",
       "type": "integer",
-      "description": "Parallel lookups.",
+      "description": "Parallel lookups, 1 to 10. Default 5.",
       "default": 5,
       "minimum": 1,
       "maximum": 10,
-      "editor": "number"
+      "editor": "number",
+      "example": 5
     }
   }
 }
