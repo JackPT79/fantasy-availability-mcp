@@ -1,6 +1,8 @@
 # NFL Injury Report & Fantasy Start/Sit API: Is My Player Playing? (NBA, NHL, MLB)
 
 [![fantasy-availability-mcp MCP server](https://glama.ai/mcp/servers/JackPT79/fantasy-availability-mcp/badges/score.svg)](https://glama.ai/mcp/servers/JackPT79/fantasy-availability-mcp)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-jackpt79-fantasy-availability-mcp-fd2773da/badge.svg)](https://www.tensorblock.co/mcp/servers/github-jackpt79-fantasy-availability-mcp-fd2773da)
+
 
 **Is my player playing?** One call returns the player's live ESPN injury status, their next game, and a fantasy start/sit call: **START / MONITOR / PIVOT / SIT**, with the reason.
 
