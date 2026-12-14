@@ -57,28 +57,7 @@
           "player": "Connor McDavid",
           "league": "nhl"
         }
-      ],
-      "items": {
-        "type": "object",
-        "properties": {
-          "player": {
-            "type": "string"
-          },
-          "league": {
-            "type": "string",
-            "enum": [
-              "auto",
-              "nfl",
-              "nba",
-              "nhl",
-              "mlb"
-            ]
-          },
-          "team": {
-            "type": "string"
-          }
-        }
-      }
+      ]
     },
     "concurrency": {
       "title": "Concurrency",
