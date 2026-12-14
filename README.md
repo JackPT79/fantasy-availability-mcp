@@ -1,7 +1,12 @@
-# Fantasy Availability MCP: NFL, NBA, NHL & MLB Injury Report + Start/Sit API
+# NFL Injury Report & Fantasy Start/Sit API: Is My Player Playing? (NBA, NHL, MLB)
 
-**Is my player playing? One call: injury status, next game, and a START / MONITOR / PIVOT / SIT call.**
-Built for AI agents (Claude, Cursor, any MCP client) and fantasy tools that need a live NFL injury report API plus NBA, NHL and MLB availability, without scraping.
+**Is my player playing?** One call returns the player's live ESPN injury status, their next game, and a fantasy start/sit call: **START / MONITOR / PIVOT / SIT**, with the reason.
+
+An NFL injury report API for AI agents (Claude, Cursor, any MCP client) and fantasy tools, covering NBA, NHL and MLB too. Look up one player, check a lineup of up to 25 players, or pull the injury report for a team or a whole league.
+
+`MONITOR` and `PIVOT` players also get `recheckAfter`, when that league's pre-game news lands (NFL 90 min before kickoff, NBA and NHL 30 min, MLB 60 min), so an agent checks back once instead of polling all morning.
+
+Run it free locally over stdio (`npx -y github:JackPT79/fantasy-availability-mcp`, no API key), or use the hosted Apify Standby MCP/HTTP endpoint: first 25 resolved lookups per Apify account free, then $0.01 per resolved lookup. `UNKNOWN` results and `get_team_injuries` are free.
 
 ## Try it in 60 seconds
 
