@@ -1,0 +1,3116 @@
+{
+ "timestamp": "2026-12-17T09:13:58Z",
+ "season": {
+  "year": 2026,
+  "type": 2,
+  "name": "Regular Season",
+  "displayName": "2026"
+ },
+ "injuries": [
+  {
+   "id": "24",
+   "displayName": "Los Angeles Chargers",
+   "injuries": [
+    {
+     "id": "653685",
+     "longComment": "Tuipulotu finished Sunday's game with a season-high seven stops, including an eight-yard sack of Aidan O'Connell late in the fourth quarter. The fourth-year linebacker is up to 44 tackles (20 solo), including 4.0 sacks, three pass defenses (including an interception), two forced fumbles and one fumble recovery across 13 games.",
+     "shortComment": "Tuipulotu finished Sunday's 41-18 win over the Raiders with seven tackles (two solo), including 1.0 sacks, and one pass defense.",
+     "status": "Active",
+     "date": "2026-12-17T02:34Z",
+     "athlete": {
+      "firstName": "Tuli",
+      "lastName": "Tuipulotu",
+      "displayName": "Tuli Tuipulotu",
+      "shortName": "T. Tuipulotu",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431442/tuli-tuipulotu",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653684",
+     "longComment": "It took until Week 14 for Phillips to record a sack, with the veteran inside linebacker getting to Aidan O'Connell for a seven-yard loss late in the fourth quarter. Phillips mostly operated on special teams through his first six NFL seasons, but he's taken on a larger role on defense in 2026 and has accumulated a career-high 78 tackles (38 solo), including 1.0 sacks, and three pass defenses (including an interception) through 13 games.",
+     "shortComment": "Phillips recorded seven tackles (six solo), including 1.0 sacks, and one pass defense in a 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-17T02:28Z",
+     "athlete": {
+      "firstName": "Del'Shawn",
+      "lastName": "Phillips",
+      "displayName": "Del'Shawn Phillips",
+      "shortName": "D. Phillips",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4240528/delshawn-phillips",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653683",
+     "longComment": "It was the first multi-sack performance of the season for Mack, and his second takedown of Fernando Mendoza was a strip-sack, although the Chargers were unable to jump on the loose ball. Mack is up to 38 tackles (22 solo), including 5.0 sacks, and one forced fumble through 13 games. He'll have his work cut out for him Thursday against the 49ers and quarterback Brock Purdy, who has been sacked only 18 times this season.",
+     "shortComment": "Mack recorded four tackles (three solo), including 2.0 sacks, and one forced fumble during the Chargers' 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-17T02:20Z",
+     "athlete": {
+      "firstName": "Khalil",
+      "lastName": "Mack",
+      "displayName": "Khalil Mack",
+      "shortName": "K. Mack",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/16710/khalil-mack",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653680",
+     "longComment": "Dye put the finishing touches on an all-around victory for the Chargers by returning a failed onside kick attempt for 38 yards to the end zone, which was his first touchdown of his seven-year NFL career. The 2020 fourth-rounder has contributed on both defense and special teams this season, but he's seen more work at inside linebacker as of late due to the absence of Daiyan Henley (knee) who will not play Thursday against the 49ers in what will be his fifth straight missed game. Dye has 39 tackles (25 solo), including 2.5 sacks, two pass defenses and two forced fumbles through 13 games.",
+     "shortComment": "Dye posted four tackles (three solo), a pass defense and a 38-yard kickoff return for a touchdown during the Chargers' 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-17T02:12Z",
+     "athlete": {
+      "firstName": "Troy",
+      "lastName": "Dye",
+      "displayName": "Troy Dye",
+      "shortName": "T. Dye",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4038946/troy-dye",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653618",
+     "longComment": "Henley will miss a fifth consecutive game due to a knee injury. The inside linebacker hasn't practiced since sustaining the injury and another absence means Troy Dye and Marlowe Wax will share snaps next to Del'Shawn Phillips for another week to cement the Chargers' defensive second level.",
+     "shortComment": "Henley (knee) has been ruled out ahead of Thursday's game against the 49ers.",
+     "status": "Out",
+     "date": "2026-12-17T00:31Z",
+     "athlete": {
+      "firstName": "Daiyan",
+      "lastName": "Henley",
+      "displayName": "Daiyan Henley",
+      "shortName": "D. Henley",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4241597/daiyan-henley",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "INACTIVE",
+       "abbreviation": "INACTIVE"
+      },
+      "type": "Knee",
+      "location": "Leg",
+      "detail": "Soreness",
+      "side": "Not Specified",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
+     "id": "653568",
+     "longComment": "Njoku has been playing through the shoulder injury for a few weeks and will now do so again. He's still in a timeshare with Charlie Kolar and Oronde Gadsden, but Njoku has run the most routes and seen the most targets among the trio in recent games.",
+     "shortComment": "Njoku (shoulder)  doesn't have an injury designation for Thursday's game against San Francisco.",
+     "status": "Active",
+     "date": "2026-12-16T21:42Z",
+     "athlete": {
+      "firstName": "David",
+      "lastName": "Njoku",
+      "displayName": "David Njoku",
+      "shortName": "D. Njoku",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3123076/david-njoku",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653567",
+     "longComment": "With Vidal missing a third straight game, he'll now target a potential return to the lineup Dec. 27 against the Dolphins. In his ongoing absence, look for Omarion Hampton to handle the bulk of the Chargers' Week 15 backfield touches, with Keaton Mitchell on hand to see complementary snaps, along with either Jaleel McLaughlin, Gregory Desrosiers or practice squad member Amar Johnson.",
+     "shortComment": "Vidal (knee)  is ruled out for Thursday's game against San Francisco.",
+     "status": "Out",
+     "date": "2026-12-16T21:41Z",
+     "athlete": {
+      "firstName": "Kimani",
+      "lastName": "Vidal",
+      "displayName": "Kimani Vidal",
+      "shortName": "K. Vidal",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4430968/kimani-vidal",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "OUT",
+       "abbreviation": "OUT"
+      },
+      "type": "Knee - MCL",
+      "location": "Leg",
+      "detail": "Sprain",
+      "side": "Not Specified",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
+     "id": "653566",
+     "longComment": "The Chargers downgraded Harris to a DNP on Wednesday, following limited listings the previous two days. That's not a great sign, but he still has some shot to play ahead of the 8:15 p.m. ET kickoff Thursday.",
+     "shortComment": "Harris (back) is listed as questionable for Thursday's game against San Francisco.",
+     "status": "Questionable",
+     "date": "2026-12-16T21:40Z",
+     "athlete": {
+      "firstName": "Tre'",
+      "lastName": "Harris",
+      "displayName": "Tre' Harris",
+      "shortName": "T. Harris",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4686612/tre-harris",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Back",
+      "location": "Torso",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "-2097768",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-16T21:40Z",
+     "athlete": {
+      "firstName": "Scott",
+      "lastName": "Matlock",
+      "displayName": "Scott Matlock",
+      "shortName": "S. Matlock",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4373684/scott-matlock",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "10",
+       "name": "Fullback",
+       "displayName": "Fullback",
+       "abbreviation": "FB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653497",
+     "longComment": "Lambert-Smith was on the field for 13 offensive snaps, ranking fourth on the team at wide receiver behind Ladd McConkey (45), Quentin Johnston (40) and Derius Davis (35), with Tre' Harris (back) inactive. Lambert-Smith has reeled in multiple passes in a contest just once this year, and he'll continue to be a fantasy afterthought Thursday night versus San Francisco.",
+     "shortComment": "Lambert-Smith failed to catch his only target during Sunday's 41-18 win over the Raiders.",
+     "status": "Active",
+     "date": "2026-12-16T03:36Z",
+     "athlete": {
+      "firstName": "KeAndre",
+      "lastName": "Lambert-Smith",
+      "displayName": "KeAndre Lambert-Smith",
+      "shortName": "K. Lambert-Smith",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4430870/keandre-lambert-smith",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653458",
+     "longComment": "Slater has been on injured reserve since early October after undergoing a procedure on his ankle. The next step in his recovery would be clearance from medical staff to return to practice, with an activation from IR to follow.",
+     "shortComment": "Head coach Jim Harbaugh said Tuesday that Slater (ankle) is progressing well in his recovery and that there's \"a really good chance\" that he returns in 2026, Alanis Thames of ESPN.com reports.",
+     "status": "Injured Reserve",
+     "date": "2026-12-16T01:48Z",
+     "athlete": {
+      "firstName": "Rashawn",
+      "lastName": "Slater",
+      "displayName": "Rashawn Slater",
+      "shortName": "R. Slater",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4242283/rashawn-slater",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "46",
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Surgery",
+      "side": "Not Specified",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
+     "id": "653450",
+     "longComment": "James was designated to return from injured reserve Monday, and the veteran safety's practice reps have been capped while he continues to work his way back from a hamstring injury. He hasn't played since Week 3, and even if he were to log a full practice Wednesday, James would have to be activated from IR in order to be available against the 49ers on Thursday.",
+     "shortComment": "James (hamstring) was a limited participant in Tuesday's practice.",
+     "status": "Injured Reserve",
+     "date": "2026-12-16T01:25Z",
+     "athlete": {
+      "firstName": "Derwin",
+      "lastName": "James Jr.",
+      "displayName": "Derwin James Jr.",
+      "shortName": "D. James Jr.",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3691739/derwin-james-jr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "36",
+       "name": "Safety",
+       "displayName": "Safety",
+       "abbreviation": "S",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR-R",
+       "abbreviation": "IR-R"
+      },
+      "type": "Hamstring",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "653359",
+     "longComment": "The Chargers' passing game looked much improved in the team's first game since former offensive coordinator Mike McDaniel was let go, but Davis didn't get in on much of the action. The fourth-year wideout did manage to overcome a concussion to suit up and caught his first pass since Week 9, but he didn't get any work as a returner for the first time since Week 2. Davis has totaled just three catches for 35 yards (with one touchdown) through 12 contests, so he's not a player fantasy managers should be targeting ahead of Thursday's tilt versus San Francisco.",
+     "shortComment": "Davis caught his only target for 14 yards against the Raiders in Sunday's 41-18 win.",
+     "status": "Active",
+     "date": "2026-12-15T04:58Z",
+     "athlete": {
+      "firstName": "Derius",
+      "lastName": "Davis",
+      "displayName": "Derius Davis",
+      "shortName": "D. Davis",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4362477/derius-davis",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653358",
+     "longComment": "Kolar led Chargers tight ends with a 52 percent offensive snap share, but that didn't lead to much production. That's been the case frequently this season -- Kolar has played at least half of Los Angeles' offensive snaps in each of his 11 contests but has topped out with season highs of three catches and 37 yards. As a block-first tight end, Kolar doesn't have much fantasy appeal ahead of a matchup against the 49ers on Thursday.",
+     "shortComment": "Kolar registered one catch for eight yards on two targets Sunday in a 41-18 win over Las Vegas.",
+     "status": "Active",
+     "date": "2026-12-15T04:50Z",
+     "athlete": {
+      "firstName": "Charlie",
+      "lastName": "Kolar",
+      "displayName": "Charlie Kolar",
+      "shortName": "C. Kolar",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4241263/charlie-kolar",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653324",
+     "longComment": "The Chargers offense finally found its footing in its first game without coordinator Mike McDaniel, who was fired by the team earlier in the week. Unfortunately for Dicker, that meant that he was restricted to point-after duties after making all four of his field-goal attempts in Week 13 against the Buccaneers. Through 13 games this season, Dicker has gone 24-for-26 on field-goal attempts (including 3-for-4 on kicks from 50-plus yards) and 21-for-21 on extra-point tries. The Chargers have a tough Week 15 matchup on tap Thursday against the 49ers.",
+     "shortComment": "Dicker made all five of his point-after tries during the Chargers' 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-15T02:10Z",
+     "athlete": {
+      "firstName": "Cameron",
+      "lastName": "Dicker",
+      "displayName": "Cameron Dicker",
+      "shortName": "C. Dicker",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4362081/cameron-dicker",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "22",
+       "name": "Place kicker",
+       "displayName": "Place Kicker",
+       "abbreviation": "PK",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653319",
+     "longComment": "Perryman will return to the IR to finish the 2026 season, this time with an undisclosed injury. It is unknown whether the issue is related to the pectoral injury that delayed the linebacker's 2026 debut until Week 10. Perryman ends the season with 12 tackles (seven solo) and one forced fumble over five games.",
+     "shortComment": "The Chargers placed Perryman (undisclosed) on injured reserve Monday.",
+     "status": "Injured Reserve",
+     "date": "2026-12-15T01:58Z",
+     "athlete": {
+      "firstName": "Denzel",
+      "lastName": "Perryman",
+      "displayName": "Denzel Perryman",
+      "shortName": "D. Perryman",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/2579621/denzel-perryman",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR"
+      },
+      "type": "Undisclosed",
+      "location": "Other",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2027-02-15"
+     }
+    },
+    {
+     "id": "653318",
+     "longComment": "Waxter was suspended in late November for a violation of team rules. The cornerback has been reinstated and could suit up for his sixth game of the season against the 49ers on Thursday.",
+     "shortComment": "The Chargers reinstated Waxter (personal) from his suspension.",
+     "status": "Active",
+     "date": "2026-12-15T01:54Z",
+     "athlete": {
+      "firstName": "Isas",
+      "lastName": "Waxter",
+      "displayName": "Isas Waxter",
+      "shortName": "I. Waxter",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4574105/isas-waxter",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "29",
+       "name": "Cornerback",
+       "displayName": "Cornerback",
+       "abbreviation": "CB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "15",
+       "name": "News",
+       "type": "news",
+       "abbreviation": "News"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653284",
+     "longComment": "Desrosiers suited up for the Giants in four games between Weeks 9 to 13, but he was cut by the team Saturday to make room on the 53-man roster for the return of Tyrone Tracy from injured reserve. Desrosiers will now have a fresh opportunity with the Chargers, and he could operate as the team's RB4 behind Omarion Hampton, Keaton Mitchell and Jaleel McLaughlin for Thursday's game against the 49ers if Kimani Vidal (knee) is not cleared to play in that contest.",
+     "shortComment": "The Chargers claimed Desrosiers off waivers from the Giants on Monday.",
+     "status": "Active",
+     "date": "2026-12-15T00:19Z",
+     "athlete": {
+      "firstName": "Greg",
+      "lastName": "Desrosiers Jr.",
+      "displayName": "Greg Desrosiers Jr.",
+      "shortName": "G. Desrosiers Jr.",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4691889/greg-desrosiers-jr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2096660",
+     "longComment": "questionable",
+     "shortComment": "questionable",
+     "status": "Questionable",
+     "date": "2026-12-14T22:01Z",
+     "athlete": {
+      "firstName": "Travis",
+      "lastName": "Burke",
+      "displayName": "Travis Burke",
+      "shortName": "T. Burke",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4876658/travis-burke",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "46",
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "-2096107",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-14T16:39Z",
+     "athlete": {
+      "firstName": "Alex",
+      "lastName": "Harkey",
+      "displayName": "Alex Harkey",
+      "shortName": "A. Harkey",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/5082660/alex-harkey",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "73",
+       "name": "Guard",
+       "displayName": "Guard",
+       "abbreviation": "G",
+       "leaf": false
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653163",
+     "longComment": "The Chargers' offense look revitalized in their first game without former coordinator Mike McDaniel, who was fired Monday. However, Mitchell saw little action offensively, and it was his first time since Week 1 that he did not see a target despite operating as the Chargers' change-of-pace back behind Omarion Hampton. Mitchell's outlook doesn't look great heading into Thursday night's game against the 49ers.",
+     "shortComment": "Mitchell turned his lone carry into zero yards and returned four kickoffs for 95 yards during the Chargers' 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-14T03:41Z",
+     "athlete": {
+      "firstName": "Keaton",
+      "lastName": "Mitchell",
+      "displayName": "Keaton Mitchell",
+      "shortName": "K. Mitchell",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4596334/keaton-mitchell",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653130",
+     "longComment": "The Chargers' offense finally came alive in Week 14, which was the team's first game after offensive coordinator Mike McDaniel was fired Monday. Gadsden hadn't caught a pass in any of his three prior outings, but the second-year tight end connected with Justin Herbert on a 17-yard touchdown pass early in the fourth quarter to put the Chargers up 27-12. It was the second touchdown catch of the year for Gadsden, who has operated in a rotational role on offense behind David Njoku and Charlie Kolar this season after finishing his rookie campaign with a 49-664-3 receiving line on 69 targets across 15 regular-season games. It was the second win of the season for the Chargers, but they'll have their hands full in Week 15 against the 49ers on Thursday.",
+     "shortComment": "Gadsden brought in both of his targets for 23 yards and a touchdown during the Chargers' 41-18 win over the Raiders on Sunday.",
+     "status": "Active",
+     "date": "2026-12-14T02:11Z",
+     "athlete": {
+      "firstName": "Oronde",
+      "lastName": "Gadsden",
+      "displayName": "Oronde Gadsden",
+      "shortName": "O. Gadsden",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4595342/oronde-gadsden",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653103",
+     "longComment": "Herbert set season highs in passing yards and touchdown passes in the Chargers' first game after parting ways with former offensive coordinator Mike McDaniel. The resurgent QB threw first-quarter touchdown passes of 19 yards to Ladd McConkey and 70 yards to Quentin Johnston before tacking on a one-yard rushing touchdown in the second quarter and a 17-yard touchdown pass to Oronde Gadsden in the fourth as the Chargers blew past their previous season high of 24 points. Herbert also led the Chargers in rushing yards in a complete performance that showcased his impressive skill set. The 2-11 Chargers will likely be forced into a pass-heavy approach Thursday, as they may be hard-pressed to keep pace against the 12-1 49ers.",
+     "shortComment": "Herbert completed 18 of 26 passes for 272 yards, three touchdowns and one interception in Sunday's 41-18 win over the Raiders. He also rushed nine times for 57 yards and a touchdown.",
+     "status": "Active",
+     "date": "2026-12-14T01:08Z",
+     "athlete": {
+      "firstName": "Justin",
+      "lastName": "Herbert",
+      "displayName": "Justin Herbert",
+      "shortName": "J. Herbert",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4038941/justin-herbert",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "8",
+       "name": "Quarterback",
+       "displayName": "Quarterback",
+       "abbreviation": "QB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653102",
+     "longComment": "Hampton thought he had a touchdown run in the second quarter, but the play was reversed on a goal-line review, and Justin Herbert vultured the TD with a one-yard sneak on the next play. The second-year RB got his sixth rushing TD of the season after all thanks to a four-yard scoring run in the fourth quarter. Hampton has churned out 85 scrimmage yards per game in the last five while scoring three times over that span. He has notched at least 14 carries in every game during this productive stretch, but Hampton's rushing workload could be scaled back if the 2-11 Chargers fall into a deep hole against the 12-1 49ers in Thursday's Week 15 matchup.",
+     "shortComment": "Hampton rushed 16 times for 52 yards and a touchdown while catching his lone target for seven yards in Sunday's 41-18 win over the Raiders.",
+     "status": "Active",
+     "date": "2026-12-14T01:07Z",
+     "athlete": {
+      "firstName": "Omarion",
+      "lastName": "Hampton",
+      "displayName": "Omarion Hampton",
+      "shortName": "O. Hampton",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685382/omarion-hampton",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653100",
+     "longComment": "McConkey capped the opening drive with a 15-yard touchdown catch and ultimately led the team in catches, though he finished second in targets and receiving yards behind Quentin Johnston, who caught five of eight targets for136 yards and a touchdown in the best game by a Chargers WR this season. LA's entire passing game looked much improved in the Chargers' first game after firing former OC Mike McDaniel, though McConkey and Co. will face far tougher competition in Week 15, when the 12-1 49ers come to town for TNF.",
+     "shortComment": "McConkey caught six of seven targets for 60 yards and a touchdown in Sunday's 41-18 win over the Raiders.",
+     "status": "Active",
+     "date": "2026-12-14T01:06Z",
+     "athlete": {
+      "firstName": "Ladd",
+      "lastName": "McConkey",
+      "displayName": "Ladd McConkey",
+      "shortName": "L. McConkey",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4612826/ladd-mcconkey",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "24",
+       "abbreviation": "LAC",
+       "name": "Chargers",
+       "location": null,
+       "displayName": "Los Angeles Chargers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    }
+   ]
+  },
+  {
+   "id": "25",
+   "displayName": "San Francisco 49ers",
+   "injuries": [
+    {
+     "id": "653682",
+     "longComment": "Warner matched his season high in passes defensed and notched at least seven stops for the fourth time in the team's last five contests. The linebacker is now up to 118 total tackles (54 solo), and with four games left this season, he's on pace to challenge his career high of 137 total tackles that he compiled during the 2021 campaign.",
+     "shortComment": "Warner recorded seven total tackles (six solo) and two passes defensed during Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-17T02:19Z",
+     "athlete": {
+      "firstName": "Fred",
+      "lastName": "Warner",
+      "displayName": "Fred Warner",
+      "shortName": "F. Warner",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3138826/fred-warner",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653681",
+     "longComment": "Sigle was able to notch his second sack of the year, getting to Rams quarterback Matthew Stafford for a nine-yard loss in the third quarter. The safety's seven stops were also his most in a contest since Week 2, and he is now up to 46 total tackles (24 solo), including 2.0 sacks, while also adding three passes defensed, a forced fumble and a fumble recovery over 10 games this season.",
+     "shortComment": "Sigle recorded seven total tackles (four solo), including 1.0 sacks, during Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-17T02:14Z",
+     "athlete": {
+      "firstName": "Marques",
+      "lastName": "Sigle",
+      "displayName": "Marques Sigle",
+      "shortName": "M. Sigle",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4693337/marques-sigle",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "36",
+       "name": "Safety",
+       "displayName": "Safety",
+       "abbreviation": "S",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653678",
+     "longComment": "Brown secured an interception for the fourth straight week, jumping in front of a deep ball from Rams quarterback Matthew Stafford in the fourth quarter. The safety was also able to register a season-high eight takedowns in the victory, compiling at least six tackles for the third straight week. Brown has now produced 76 total tackles (45 solo) and nine passes defensed, including four interceptions, while also adding a defensive touchdown over 13 contests this year.",
+     "shortComment": "Brown recorded eight total tackles (five solo) and an interception during Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-17T02:09Z",
+     "athlete": {
+      "firstName": "Ji'Ayir",
+      "lastName": "Brown",
+      "displayName": "Ji'Ayir Brown",
+      "shortName": "J. Brown",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4693644/jiayir-brown",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "36",
+       "name": "Safety",
+       "displayName": "Safety",
+       "abbreviation": "S",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653673",
+     "longComment": "Puni logged three limited practice sessions during Week 15 prep. The right guard is dealing with a knee injury he sustained before the 49ers' Week 13 win over the Giants. After sitting out that contest, Puni suited up to play through the injury for Week 14 and is set to do the same for Week 15. If Puni has suffered a setback in his recovery and cannot suit up for Week 15 against the Chargers, Austen Pleasants will likely start at right guard for the 49ers.",
+     "shortComment": "Puni (knee) is listed as questionable for Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+     "status": "Questionable",
+     "date": "2026-12-17T02:00Z",
+     "athlete": {
+      "firstName": "Dominick",
+      "lastName": "Puni",
+      "displayName": "Dominick Puni",
+      "shortName": "D. Puni",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/5092959/dominick-puni",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "73",
+       "name": "Guard",
+       "displayName": "Guard",
+       "abbreviation": "G",
+       "leaf": false
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Knee",
+      "location": "Leg",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "653647",
+     "longComment": "Stout is set to suit up for Thursday night's game despite logging only limited practice sessions throughout Week 15 prep. The 49ers sorely needed the slot cornerback healthy due to starting outside cornerback Deommodore Lenoir (knee) being ruled out with an MCL injury. Stout is coming off an exceptional Week 14 where he accumulated six tackles (two solo), including 0.5 sacks, and one pass defensed for an interception in a win against Matthew Stafford's Rams.",
+     "shortComment": "Stout (shoulder) does not have any injury designation ahead of Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+     "status": "Active",
+     "date": "2026-12-17T01:18Z",
+     "athlete": {
+      "firstName": "Upton",
+      "lastName": "Stout",
+      "displayName": "Upton Stout",
+      "shortName": "U. Stout",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4565200/upton-stout",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "29",
+       "name": "Cornerback",
+       "displayName": "Cornerback",
+       "abbreviation": "CB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653643",
+     "longComment": "Greenlaw remains questionable with the same neck injury that has been plaguing the linebacker for several weeks. The 29-year-old has been suiting up despite the issue and played 83 percent of the 49ers' defensive snaps in the team's Week 15 win over the Rams. Greenlaw will likely overcome the injury for Thursday's contest, leaving Garret Wallow and Luke Gifford on standby in a reserve role.",
+     "shortComment": "Greenlaw (neck) is listed as questionable for Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+     "status": "Questionable",
+     "date": "2026-12-17T01:11Z",
+     "athlete": {
+      "firstName": "Dre",
+      "lastName": "Greenlaw",
+      "displayName": "Dre Greenlaw",
+      "shortName": "D. Greenlaw",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3916903/dre-greenlaw",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "15",
+       "name": "News",
+       "type": "news",
+       "abbreviation": "News"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Neck",
+      "location": "Head",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "653638",
+     "longComment": "Lenoir did not participate in any Week 15 prep sessions due to the MCL injury he sustained in Sunday's win over the Rams. The cornerback avoided a significant injury but will not be able to get back to playing shape in time for the team's Thursday night turnaround. Nate Hobbes is set to start at outside cornerback opposite Renardo Green for Thursday's contest against the Chargers.",
+     "shortComment": "Lenoir (knee) has been ruled out ahead of Thursday night's game against the Chargers, Matt Barrows of The Athletic reports.",
+     "status": "Out",
+     "date": "2026-12-17T01:05Z",
+     "athlete": {
+      "firstName": "Deommodore",
+      "lastName": "Lenoir",
+      "displayName": "Deommodore Lenoir",
+      "shortName": "D. Lenoir",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4242488/deommodore-lenoir",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "29",
+       "name": "Cornerback",
+       "displayName": "Cornerback",
+       "abbreviation": "CB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "4",
+      "name": "INJURY_STATUS_OUT",
+      "description": "out",
+      "abbreviation": "O"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "OUT",
+       "abbreviation": "OUT"
+      },
+      "type": "Knee - MCL",
+      "location": "Leg",
+      "detail": "Sprain",
+      "side": "Right",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
+     "id": "-2097980",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-16T23:05Z",
+     "athlete": {
+      "firstName": "Garret",
+      "lastName": "Wallow",
+      "displayName": "Garret Wallow",
+      "shortName": "G. Wallow",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4241807/garret-wallow",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2097982",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-16T23:05Z",
+     "athlete": {
+      "firstName": "Siran",
+      "lastName": "Neal",
+      "displayName": "Siran Neal",
+      "shortName": "S. Neal",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3057524/siran-neal",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "36",
+       "name": "Safety",
+       "displayName": "Safety",
+       "abbreviation": "S",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2097984",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-16T23:05Z",
+     "athlete": {
+      "firstName": "Luke",
+      "lastName": "Gifford",
+      "displayName": "Luke Gifford",
+      "shortName": "L. Gifford",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3116097/luke-gifford",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "30",
+       "name": "Linebacker",
+       "displayName": "Linebacker",
+       "abbreviation": "LB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653583",
+     "longComment": "Jones was available for Sunday's win over the Rams as the backup QB. He's ready for the same job Thursday night.",
+     "shortComment": "Jones (ankle) doesn't have an injury designation for Thursday's game against the Chargers, Matt Barrows of The Athletic reports.",
+     "status": "Active",
+     "date": "2026-12-16T22:37Z",
+     "athlete": {
+      "firstName": "Mac",
+      "lastName": "Jones",
+      "displayName": "Mac Jones",
+      "shortName": "M. Jones",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4241464/mac-jones",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "8",
+       "name": "Quarterback",
+       "displayName": "Quarterback",
+       "abbreviation": "QB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653565",
+     "longComment": "After being listed as limited on the 49ers' first two Week 15 injury reports due to the shoulder injury that sidelined him in Week 13, Samuel has a chance to suit up for a second consecutive contest. This past Sunday against the Rams, he hauled in six of eight targets for 80 yards and rushed one time for two yards. Fellow WR Mike Evans (Achilles) also is questionable for Thursday's matchup, so the statuses of both players will be clarified about 90 minutes before an 8:15 p.m. ET kickoff.",
+     "shortComment": "Samuel (shoulder) is listed as questionable for Thursday's game at the Chargers, Matt Maiocco of NBC Sports Bay Area reports.",
+     "status": "Questionable",
+     "date": "2026-12-16T21:40Z",
+     "athlete": {
+      "firstName": "Deebo",
+      "lastName": "Samuel Sr.",
+      "displayName": "Deebo Samuel Sr.",
+      "shortName": "D. Samuel Sr.",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3126486/deebo-samuel-sr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Shoulder",
+      "location": "Arm",
+      "detail": "Not Specified",
+      "side": "Not Specified",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "653562",
+     "longComment": "Evans was a limited practice participant Tuesday after being listed as a non-participant Monday. He appears on track to play, but fantasy managers will want to make sure in the lead-up to Thursday's 8:15 p.m. ET kickoff. Fellow San Francisco wideout Deebo Samuel (shoulder) is also listed as questionable.",
+     "shortComment": "Evans (Achilles) is listed as questionable for Thursday's game against the Chargers, Matt Maiocco of NBC Sports Bay Area reports.",
+     "status": "Questionable",
+     "date": "2026-12-16T21:37Z",
+     "athlete": {
+      "firstName": "Mike",
+      "lastName": "Evans",
+      "displayName": "Mike Evans",
+      "shortName": "M. Evans",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/16737/mike-evans",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "2",
+      "name": "INJURY_STATUS_QUESTIONABLE",
+      "description": "questionable",
+      "abbreviation": "Q"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "QUESTIONABLE",
+       "abbreviation": "QUESTIONABLE"
+      },
+      "type": "Achilles",
+      "location": "Leg",
+      "detail": "Tendinitis",
+      "side": "Right",
+      "returnDate": "2026-12-17"
+     }
+    },
+    {
+     "id": "653509",
+     "longComment": "All 13 of James' snaps were with special teams. The second-year running back has now gone three straight games without an offensive snap, as Christian McCaffrey and Kaelon Black are getting all of San Francisco's running-back opportunities. Unless one of those two needs to miss time, James doesn't figure to be a factor in the team's offense.",
+     "shortComment": "James did not log any offensive snaps Sunday in a 27-12 victory against the Rams. He recorded one assisted tackle on special teams.",
+     "status": "Active",
+     "date": "2026-12-16T04:32Z",
+     "athlete": {
+      "firstName": "Jordan",
+      "lastName": "James",
+      "displayName": "Jordan James",
+      "shortName": "J. James",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685397/jordan-james",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "9",
+       "name": "Running Back",
+       "displayName": "Running Back",
+       "abbreviation": "RB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653508",
+     "longComment": "Farrell posted a 44 percent offensive snap share but was used primarily as a blocker. The veteran tight end had caught at least one pass in a season-high three straight games coming into Sunday, though his 4-30-1 line across those contests didn't portend a major upswing in his offensive involvement. George Kittle remains the only 49ers tight end worth a fantasy roster spot heading into Thursday's Week 15 clash against the Chargers.",
+     "shortComment": "Farrell did not log a target or a touch in Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-16T04:21Z",
+     "athlete": {
+      "firstName": "Luke",
+      "lastName": "Farrell",
+      "displayName": "Luke Farrell",
+      "shortName": "L. Farrell",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4040612/luke-farrell",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653505",
+     "longComment": "Robinson entered Sunday with no targets or touches in each of his past three games, so even the modest one-catch performance represented an upswing in production. The veteran wideout finished fourth among San Francisco wideouts with 18 offensive snaps, which is exactly how many snaps he's averaged across his past three contests. Robinson doesn't have a big enough role in San Francisco's offense to be a viable fantasy play in Week 15 against the Chargers on Thursday.",
+     "shortComment": "Robinson caught his only target for 16 yards Sunday in a 27-12 victory over the Rams.",
+     "status": "Active",
+     "date": "2026-12-16T04:02Z",
+     "athlete": {
+      "firstName": "Demarcus",
+      "lastName": "Robinson",
+      "displayName": "Demarcus Robinson",
+      "shortName": "D. Robinson",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3043116/demarcus-robinson",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653500",
+     "longComment": "With all of Mike Evans (Achilles), Deebo Samuel (shoulder), Keenan Allen and Demarcus Robinson active, Watkins reverted to the No. 5 receiver role, which resulted in just 13 offensive snaps. For the first time since Week 5, Watkins finished without a catch or a target, though he did help out as a returner. It's likely that Watkins won't be much of a factor on offense moving forward unless injuries best San Francisco's wideout corps again.",
+     "shortComment": "Watkins did not have a touch or a target in Sunday's 27-12 victory over the Rams. He returned two punts for 17 yards and two kickoffs for 37 yards.",
+     "status": "Active",
+     "date": "2026-12-16T03:53Z",
+     "athlete": {
+      "firstName": "Jordan",
+      "lastName": "Watkins",
+      "displayName": "Jordan Watkins",
+      "shortName": "J. Watkins",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4431466/jordan-watkins",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653411",
+     "longComment": "Out of action since sustaining a deltoid sprain of his left ankle in the 49ers' Sept. 16 season-opening win over the Rams and requiring surgery, Stribling finally appears to have neared the finish line of his lengthy recovery process. Though the 49ers are planning to open Stribling's 21-day practice window next week, it's not year clear if the rookie wideout is a realistic candidate to be reinstated from IR ahead of their Dec. 27 matchup with Kansas City. Barring any setbacks once he returns to practice, Stribling should at least have a strong chance at playing at some point before the regular season comes to a close.",
+     "shortComment": "San Francisco head coach Kyle Shanahan reiterated Tuesday that Stribling (ankle) remains on track to be designated for return from injured reserve in Week 16, Jennifer Lee Chan of NBC Sports Bay Area reports.",
+     "status": "Injured Reserve",
+     "date": "2026-12-15T22:07Z",
+     "athlete": {
+      "firstName": "De'Zhaun",
+      "lastName": "Stribling",
+      "displayName": "De'Zhaun Stribling",
+      "shortName": "D. Stribling",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4710714/dezhaun-stribling",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "13",
+       "name": "Day-To-Day",
+       "type": "day-to-day",
+       "abbreviation": "Day-To-Day"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "5",
+      "name": "INJURY_STATUS_IR",
+      "description": "Injured Reserve",
+      "abbreviation": "IR"
+     },
+     "details": {
+      "fantasyStatus": {
+       "description": "IR",
+       "abbreviation": "IR"
+      },
+      "type": "Ankle",
+      "location": "Leg",
+      "detail": "Surgery",
+      "side": "Left",
+      "returnDate": "2026-12-27"
+     }
+    },
+    {
+     "id": "653226",
+     "longComment": "The veteran kicker was good from 51 and 42 yards before pushing his third attempt wide right in the fourth quarter. Pineiro has been one of the few liabilities in San Francisco this season, as he's made just 14 of 19 field-goal tries, good for just a 73.7 percent success rate, which is a career-worst mark for the 31-year-old. He's also missed five of his 49 extra-point attempts in 2026. It will be interesting to see if he makes it to the postseason with the Niners.",
+     "shortComment": "Pineiro made two of three field-goal attempts and all three PATs in Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-14T17:57Z",
+     "athlete": {
+      "firstName": "Eddy",
+      "lastName": "Pineiro",
+      "displayName": "Eddy Pineiro",
+      "shortName": "E. Pineiro",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4034949/eddy-pineiro",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "22",
+       "name": "Place kicker",
+       "displayName": "Place Kicker",
+       "abbreviation": "PK",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653221",
+     "longComment": "The Niners controlled this one almost from the start, and Brock Purdy attempted just 28 passes, while San Francisco ran the ball 32 times. Deebo Samuel was the only 49ers player to register more than 37 receiving yards. In five games since being acquired from the Colts, Allen has caught 20 of 24 targets for 240 yards and a touchdown. He'll be a fantasy WR4 for Thursday's date with the Chargers, the organization Allen spent 12 of his first 13 seasons in the league with before signing with Indianapolis earlier this year.",
+     "shortComment": "Allen caught all three targets for 29 yards in Sunday's 27-12 win over the Rams.",
+     "status": "Active",
+     "date": "2026-12-14T17:28Z",
+     "athlete": {
+      "firstName": "Keenan",
+      "lastName": "Allen",
+      "displayName": "Keenan Allen",
+      "shortName": "K. Allen",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/15818/keenan-allen",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2096201",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-14T16:46Z",
+     "athlete": {
+      "firstName": "Ephesians",
+      "lastName": "Prysock",
+      "displayName": "Ephesians Prysock",
+      "shortName": "E. Prysock",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4685523/ephesians-prysock",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "29",
+       "name": "Cornerback",
+       "displayName": "Cornerback",
+       "abbreviation": "CB",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2096204",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-14T16:46Z",
+     "athlete": {
+      "firstName": "Khalid",
+      "lastName": "Kareem",
+      "displayName": "Khalid Kareem",
+      "shortName": "K. Kareem",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4039029/khalid-kareem",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "31",
+       "name": "Defensive End",
+       "displayName": "Defensive End",
+       "abbreviation": "DE",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2096207",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-14T16:46Z",
+     "athlete": {
+      "firstName": "Jacob",
+      "lastName": "Cowing",
+      "displayName": "Jacob Cowing",
+      "shortName": "J. Cowing",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4575665/jacob-cowing",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "1",
+       "name": "Wide Receiver",
+       "displayName": "Wide Receiver",
+       "abbreviation": "WR",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "-2096199",
+     "longComment": "",
+     "shortComment": "",
+     "status": "Active",
+     "date": "2026-12-14T16:46Z",
+     "athlete": {
+      "firstName": "Enrique",
+      "lastName": "Cruz Jr.",
+      "displayName": "Enrique Cruz Jr.",
+      "shortName": "E. Cruz Jr.",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/4691556/enrique-cruz-jr",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "46",
+       "name": "Offensive Tackle",
+       "displayName": "Offensive Tackle",
+       "abbreviation": "OT",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    },
+    {
+     "id": "653177",
+     "longComment": "Kittle had his fair share of blocking duties against an aggressive Rams front, which helps explain his modest target total. However, the veteran tight end made good use of his scant opportunities, recording his 10th touchdown grab of the season on a 13-yard catch in the first quarter that erased an early 3-0 deficit for San Francisco. Kittle sports a 55-724-10 line across 13 games heading into a Week 15 road matchup against the Chargers on Thursday night.",
+     "shortComment": "Kittle brought in three of four targets for 20 yards and a touchdown in the 49ers' 27-12 win over the Rams on Sunday.",
+     "status": "Active",
+     "date": "2026-12-14T04:47Z",
+     "athlete": {
+      "firstName": "George",
+      "lastName": "Kittle",
+      "displayName": "George Kittle",
+      "shortName": "G. Kittle",
+      "links": [
+       {
+        "language": "en-US",
+        "rel": [
+         "playercard",
+         "desktop",
+         "athlete"
+        ],
+        "href": "https://www.espn.com/nfl/player/_/id/3040151/george-kittle",
+        "text": "Player Card",
+        "shortText": "Player Card",
+        "isExternal": false,
+        "isPremium": false
+       }
+      ],
+      "position": {
+       "id": "7",
+       "name": "Tight End",
+       "displayName": "Tight End",
+       "abbreviation": "TE",
+       "leaf": true
+      },
+      "team": {
+       "id": "25",
+       "abbreviation": "SF",
+       "name": "49ers",
+       "location": null,
+       "displayName": "San Francisco 49ers"
+      },
+      "status": {
+       "id": "1",
+       "name": "Active",
+       "type": "active",
+       "abbreviation": "Active"
+      }
+     },
+     "source": {
+      "id": "1",
+      "description": "basic/manual",
+      "state": "basic"
+     },
+     "type": {
+      "id": "0",
+      "name": "INJURY_STATUS_ACTIVE",
+      "description": "active",
+      "abbreviation": "A"
+     }
+    }
+   ]
+  }
+ ]
+}
