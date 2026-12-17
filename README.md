@@ -93,7 +93,7 @@ Your MCP client starts that command itself. Paste one of these configs.
 - **Fast:** Standby server, in-memory 60-second cache, a 9-player lineup resolved in about 2 seconds on a cold cache in local testing.
 - **Honest failures:** an unknown player or an upstream error returns `status: "UNKNOWN"` with an `error` and is **not billed**.
 
-Data source: ESPN's public injury report, scoreboard and player search. Injury reports are only as fresh as ESPN's; always check pre-game inactives before lock.
+Data source: ESPN's public injury report, scoreboard and player search. For NFL, injury status comes from ESPN, with NFL.com's official injury report overriding IR for players designated to return who have a game status (Questionable, Doubtful or Out). Injury reports are only as fresh as these sources; always check pre-game inactives before lock.
 
 ## Pricing
 
@@ -267,7 +267,7 @@ One dataset record per lookup (see the example response below): `status`, `recom
 
 **How much does it cost?** The first 25 resolved lookups per Apify account are free, then $0.01 per resolved lookup. `UNKNOWN` results and `get_team_injuries` are free.
 
-**Where does the data come from?** ESPN's public injury report, scoreboard and player search. No login, no scraping of private data.
+**Where does the data come from?** ESPN's public injury report, scoreboard and player search. For NFL, injury status comes from ESPN, with NFL.com's official injury report overriding IR for players designated to return who have a game status. No login, no scraping of private data.
 
 **How fresh is it?** Responses are cached for 60 seconds. Injury reports are only as fresh as ESPN's, so check pre-game inactives before lineup lock.
 
